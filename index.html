@@ -68,6 +68,16 @@ h3{font-size:1.12rem;margin:0 0 14px;font-weight:700}
 .ins b{display:block;font-size:1.08rem;margin-bottom:6px;padding-left:40px}
 .ins span{color:var(--ink-2);font-size:.98rem}
 
+
+/* key insights */
+.kis{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.ki{display:grid;grid-template-columns:auto 1fr;column-gap:18px;align-items:start}
+.ki-n{grid-row:1/4;font-size:.85rem;font-weight:700;color:var(--ink-3);padding-top:8px;font-variant-numeric:tabular-nums}
+.ki-stat{font-size:2.3rem;font-weight:800;line-height:1.1;color:var(--s1)}
+.ki b{display:block;font-size:1.12rem;margin:6px 0 6px}
+.ki span{color:var(--ink-2);font-size:.98rem}
+#key-insights .sec-k{color:var(--s1);font-weight:700;letter-spacing:.04em}
+
 /* bars (RTL, grow from the right) */
 .bars{display:flex;flex-direction:column;gap:9px}
 .bar{display:grid;grid-template-columns:minmax(120px,38%) 1fr;align-items:center;gap:12px;font-size:.93rem}
@@ -163,7 +173,8 @@ footer ul{padding:0 18px 0 0}
   .wrap{padding:0 18px}
   header{padding:54px 0 26px}
   .glass{padding:20px 18px;border-radius:16px}
-  .grid2,.insights{grid-template-columns:1fr}
+  .grid2,.insights,.kis{grid-template-columns:1fr}
+  .ki-stat{font-size:1.9rem}
   .tiles{gap:10px}
   .tile .big{font-size:1.9rem}
   section{padding:42px 0 4px}
@@ -197,17 +208,18 @@ footer ul{padding:0 18px 0 0}
 
 <main class="wrap">
 
-<section>
-  <div class="sec-k">בקיצור</div>
-  <h2>שבע תובנות</h2>
-  <div class="insights">
-    <div class="glass ins reveal"><b>AI יוצר כמעט בדיוק כמה שהוא מוחק</b><span>19 מיליון משרות חדשות מול 18 מיליון שנעלמות. אבל התנועה עצמה כמעט הוכפלה לעומת הדוח הקודם.</span></div>
-    <div class="glass ins reveal"><b>הפתרון של המעסיקים הוא לשנות מבפנים</b><span>59% מתכננים לשנות את המשימות שעובדים עושים, ו-50% להעביר עובדים מתפקיד שמצטמצם לתפקיד שגדל.</span></div>
-    <div class="glass ins reveal"><b>אוריינות AI במקום הראשון, אבל רוב הרשימה אנושית</b><span>שבע מעשר המיומנויות המובילות הן לא טכנולוגיות. גמישות, חשיבה אנליטית, יצירתיות, מנהיגות וסקרנות.</span></div>
-    <div class="glass ins reveal"><b>הפער בהכשרה מתרחב</b><span>מתוך 100 עובדים, 64 יצטרכו הכשרה עד 2032 (בדוח הקודם 59), ו-14 כנראה לא יקבלו אותה (בדוח הקודם 11).</span></div>
-    <div class="glass ins reveal"><b>לתפקיד שנעלם יש שכנים בצרה</b><span>44% מהתפקידים הכי קרובים לתפקיד שנעלם, נעלמים גם הם. כשש מכל עשר דרכי מעבר דורשות לעבור לתחום אחר.</span></div>
-    <div class="glass ins reveal"><b>התואר האקדמי מאבד מעמד</b><span>רק 23% מהמעסיקים רואים בו דרך עיקרית לבדוק מיומנויות. ב-2023 זה היה 45%.</span></div>
-    <div class="glass ins reveal" style="grid-column:1/-1"><b>שחיקת מיומנויות היא הסיכון שהכי פחות מטפלים בו</b><span>53% מהמעסיקים רואים את הסכנה שעובדים יאבדו יכולות כי AI עושה את החשיבה בשבילם. רק 29% עושים משהו נגדה.</span></div>
+<section id="key-insights">
+  <div class="sec-k">Key Insights</div>
+  <h2>שבע התובנות המרכזיות של הדוח</h2>
+  <p class="answer">אם יש זמן רק לדבר אחד, זה הדבר. כל תובנה עם המספר שעומד מאחוריה, והפירוט בהמשך העמוד.</p>
+  <div class="kis">
+    <div class="glass ki reveal"><div class="ki-n">01</div><div class="ki-stat num">‎+0.4M</div><b>AI יוצר כמעט בדיוק כמה שהוא מוחק</b><span>19 מיליון משרות חדשות מול 18 מיליון שנעלמות. אבל התנועה עצמה כמעט הוכפלה לעומת הדוח הקודם, ולכן השאלה היא לא כמה משרות יהיו אלא מי יעבור לאן.</span></div>
+    <div class="glass ki reveal"><div class="ki-n">02</div><div class="ki-stat num">59%</div><b>הפתרון של המעסיקים הוא לשנות מבפנים</b><span>59% מתכננים לשנות את המשימות שעובדים עושים, ו-50% להעביר עובדים מתפקיד שמצטמצם לתפקיד שגדל. רק 17% מתכננים לפטר.</span></div>
+    <div class="glass ki reveal"><div class="ki-n">03</div><div class="ki-stat num">7 מ-10</div><b>אוריינות AI במקום הראשון, אבל רוב הרשימה אנושית</b><span>אוריינות AI מובילה עם 53%. אבל שבע מעשר המיומנויות המובילות הן לא טכנולוגיות. גמישות, חשיבה אנליטית, יצירתיות, מנהיגות וסקרנות.</span></div>
+    <div class="glass ki reveal"><div class="ki-n">04</div><div class="ki-stat num">14 מ-100</div><b>הפער בהכשרה מתרחב</b><span>64 מכל 100 עובדים יצטרכו הכשרה עד 2032 (בדוח הקודם 59), ו-14 כנראה לא יקבלו אותה (בדוח הקודם 11).</span></div>
+    <div class="glass ki reveal"><div class="ki-n">05</div><div class="ki-stat num">44%</div><b>לתפקיד שנעלם יש שכנים בצרה</b><span>44% מהתפקידים הכי קרובים לתפקיד שנעלם, נעלמים גם הם. כשש מכל עשר דרכי מעבר דורשות לעבור לתחום אחר.</span></div>
+    <div class="glass ki reveal"><div class="ki-n">06</div><div class="ki-stat num">23%</div><b>התואר האקדמי מאבד מעמד</b><span>רק 23% מהמעסיקים רואים בו דרך עיקרית לבדוק מיומנויות בגיוס. ב-2023 זה היה 45%. ניסיון עבודה ומבחנים פנימיים תפסו את מקומו.</span></div>
+    <div class="glass ki reveal" style="grid-column:1/-1"><div class="ki-n">07</div><div class="ki-stat num">53% <small style="font-size:1rem;color:var(--ink-2);font-weight:400">מול</small> 29%</div><b>שחיקת מיומנויות היא הסיכון שהכי פחות מטפלים בו</b><span>53% מהמעסיקים רואים את הסכנה שעובדים יאבדו יכולות כי AI עושה את החשיבה בשבילם. רק 29% עושים משהו נגדה.</span></div>
   </div>
 </section>
 
