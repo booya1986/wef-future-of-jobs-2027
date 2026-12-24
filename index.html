@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%23338ced%22/></svg>">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>דוח עתיד המשרות 2027, התובנות המרכזיות</title>
+<meta name="description" content="התובנות והנתונים המרכזיים מדוח Future of Jobs 2027 של הפורום הכלכלי העולמי. משרות, מיומנויות, הכשרה, מעברים בין תפקידים ו-AI בעבודה.">
+<meta property="og:title" content="דוח עתיד המשרות 2027, התובנות המרכזיות">
+<meta property="og:description" content="AI כמעט לא משנה את מספר המשרות. הוא משנה אילו משרות יש ומה צריך לדעת כדי לעשות אותן.">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b111c; --surface:#0e1522; --ink:#eef2f8; --ink-2:#a9b3c4; --ink-3:#7c8799;
+  --hair:rgba(255,255,255,.09); --grid:rgba(255,255,255,.06);
+  --s1:#338ced; --s2:#00a888; --s3:#e76624; --ctx:#3a4456;
+  --ease:cubic-bezier(.23,1,.32,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Heebo,system-ui,sans-serif;font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:
+  radial-gradient(900px 600px at 85% -10%,rgba(51,140,237,.18),transparent 60%),
+  radial-gradient(700px 500px at 5% 30%,rgba(0,168,136,.10),transparent 60%),
+  radial-gradient(800px 600px at 60% 110%,rgba(231,102,36,.08),transparent 60%)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+.num{font-variant-numeric:tabular-nums}
+a{color:var(--s1)}
+
+/* glass */
+.glass{position:relative;isolation:isolate;border-radius:20px;padding:26px 28px;box-shadow:0 10px 40px rgba(0,0,0,.35)}
+.glass::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;
+  background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.025));
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  box-shadow:inset 0 0 0 1px var(--hair)}
+
+/* hero */
+header{padding:84px 0 40px}
+.kicker{font-size:.9rem;color:var(--ink-2);letter-spacing:.02em}
+h1{font-size:clamp(2.1rem,5vw,3.6rem);line-height:1.15;font-weight:800;margin:14px 0 18px;max-width:18ch}
+h1 em{font-style:normal;color:var(--s1)}
+.lede{font-size:1.2rem;color:var(--ink-2);max-width:62ch;margin:0}
+.caveat{margin-top:22px;font-size:.95rem;color:var(--ink-2);max-width:70ch}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:38px}
+.tile .big{font-size:2.5rem;font-weight:800;line-height:1.1}
+.tile .lab{color:var(--ink-2);font-size:.95rem;margin-top:6px}
+
+section{padding:56px 0 8px}
+h2{font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.25;margin:0 0 10px;font-weight:800}
+.sec-k{color:var(--ink-3);font-size:.9rem;font-weight:500}
+.answer{font-size:1.15rem;color:var(--ink);max-width:68ch;margin:6px 0 26px}
+p{max-width:70ch}
+.muted{color:var(--ink-2)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+h3{font-size:1.12rem;margin:0 0 14px;font-weight:700}
+.src{font-size:.8rem;color:var(--ink-3);margin-top:14px}
+
+/* insights */
+.insights{counter-reset:i;display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.ins{counter-increment:i}
+.ins::after{content:counter(i);position:absolute;top:18px;left:22px;font-size:2.4rem;font-weight:800;color:rgba(255,255,255,.08)}
+.ins b{display:block;font-size:1.08rem;margin-bottom:6px;padding-left:40px}
+.ins span{color:var(--ink-2);font-size:.98rem}
+
+/* bars (RTL, grow from the right) */
+.bars{display:flex;flex-direction:column;gap:9px}
+.bar{display:grid;grid-template-columns:minmax(120px,38%) 1fr;align-items:center;gap:12px;font-size:.93rem}
+.bar .lbl{color:var(--ink-2);line-height:1.3}
+.bar .track{position:relative;height:22px}
+.bar .fill{position:absolute;top:3px;bottom:3px;right:0;border-radius:0 4px 4px 0;border-radius:4px 0 0 4px;background:var(--s1);
+  transform-origin:right;transform:scaleX(0);transition:transform 1s var(--ease)}
+.bar .val{position:absolute;top:0;line-height:22px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--ink);opacity:0;transition:opacity .6s .5s}
+.in .bar .fill{transform:scaleX(1)}
+.in .bar .val{opacity:1}
+.bar.neg .fill{background:var(--s3)}
+.bar.alt .fill{background:var(--s2)}
+.bar.ctx .fill{background:var(--ctx)}
+
+/* diverging jobs chart */
+.div{display:flex;flex-direction:column;gap:8px}
+.drow{display:grid;grid-template-columns:1fr 1fr;align-items:center;font-size:.92rem}
+.drow .side{display:flex;align-items:center;gap:10px}
+.drow .gro{justify-content:flex-start;border-left:1px solid var(--hair);padding-left:10px}
+.drow .dec{justify-content:flex-start;padding-right:10px;flex-direction:row}
+.dfill{height:16px;border-radius:4px;transform:scaleX(0);transition:transform 1s var(--ease)}
+.gro .dfill{background:var(--s1);transform-origin:right}
+.dec .dfill{background:var(--s3);transform-origin:right}
+.in .dfill{transform:scaleX(1)}
+.dname{color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dval{font-weight:700;font-variant-numeric:tabular-nums;min-width:3.2em}
+.dhead{display:grid;grid-template-columns:1fr 1fr;font-weight:700;margin-bottom:6px;font-size:.95rem}
+.dhead span:first-child{color:var(--s1)} .dhead span:last-child{color:var(--s3);padding-right:10px}
+
+/* churn table */
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{text-align:right;padding:10px 8px;border-bottom:1px solid var(--hair)}
+th{color:var(--ink-3);font-weight:500;font-size:.85rem}
+td.n{font-variant-numeric:tabular-nums;font-weight:600}
+.mini{display:flex;gap:2px;height:10px;margin-top:6px}
+.mini i{display:block;border-radius:2px}
+
+/* waffle */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tab{font:inherit;font-size:.92rem;color:var(--ink-2);background:rgba(255,255,255,.04);border:1px solid var(--hair);border-radius:999px;padding:7px 16px;cursor:pointer;transition:background .2s,color .2s}
+.tab[aria-pressed="true"]{background:rgba(51,140,237,.22);color:var(--ink);border-color:rgba(51,140,237,.5)}
+.tab:focus-visible{outline:2px solid var(--s1);outline-offset:2px}
+.wafwrap{display:grid;grid-template-columns:minmax(220px,300px) 1fr;gap:30px;align-items:center}
+.waffle{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;direction:rtl}
+.waffle i{aspect-ratio:1;border-radius:4px;background:var(--ctx);transition:background .45s var(--ease)}
+.legend{display:flex;flex-direction:column;gap:12px}
+.lg{display:grid;grid-template-columns:16px 3.2em 1fr;gap:10px;align-items:center}
+.lg i{width:14px;height:14px;border-radius:3px}
+.lg b{font-size:1.5rem;font-variant-numeric:tabular-nums}
+.lg span{color:var(--ink-2)}
+
+/* stacked deployment */
+.stack{display:flex;gap:2px;height:46px;border-radius:6px;overflow:hidden;margin:8px 0 14px}
+.stack div{display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.95rem;color:#0b111c}
+.keyrow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;font-size:.85rem;color:var(--ink-2)}
+.keyrow div{display:flex;gap:8px;align-items:flex-start}
+.keyrow i{flex:none;width:12px;height:12px;border-radius:3px;margin-top:5px}
+
+/* paired risks */
+.pair{display:grid;grid-template-columns:minmax(140px,34%) 1fr;gap:12px;align-items:center;margin-bottom:14px;font-size:.93rem}
+.pair .lbl{color:var(--ink-2)}
+.pb{display:flex;flex-direction:column;gap:3px}
+.pb .bar{grid-template-columns:4.8em 1fr;font-size:.82rem}
+
+.stat{font-size:2.2rem;font-weight:800;line-height:1.1}
+.stat small{font-size:1rem;color:var(--ink-2);font-weight:400}
+.k{color:var(--ink-2);font-size:.95rem;margin-top:6px}
+.tag{display:inline-block;font-size:.78rem;color:var(--ink-2);border:1px solid var(--hair);border-radius:999px;padding:2px 10px;margin-bottom:12px}
+
+.prof ul{margin:0;padding:0 18px 0 0}
+.prof li{margin-bottom:8px;color:var(--ink-2)}
+.prof li b{color:var(--ink)}
+
+footer{padding:56px 0 70px;color:var(--ink-3);font-size:.9rem}
+footer ul{padding:0 18px 0 0}
+
+#tip{position:fixed;pointer-events:none;z-index:10;background:#1a2333;color:var(--ink);border:1px solid var(--hair);border-radius:8px;padding:6px 10px;font-size:.85rem;opacity:0;transition:opacity .15s;max-width:260px}
+[data-tip]{cursor:default}
+
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  .reveal,.bar .fill,.bar .val,.dfill,.waffle i{transition:none!important}
+}
+@media (max-width:900px){
+  .tiles,.grid4{grid-template-columns:repeat(2,1fr)}
+  .grid3{grid-template-columns:1fr}
+  .keyrow{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 18px}
+  header{padding:54px 0 26px}
+  .glass{padding:20px 18px;border-radius:16px}
+  .grid2,.insights{grid-template-columns:1fr}
+  .tiles{gap:10px}
+  .tile .big{font-size:1.9rem}
+  section{padding:42px 0 4px}
+  .wafwrap{grid-template-columns:1fr;gap:20px}
+  .waffle{max-width:280px}
+  .bar{grid-template-columns:42% 1fr}
+  .drow{font-size:.82rem}
+  .dname{white-space:normal}
+  .drow .side{flex-wrap:wrap;gap:4px 8px;padding-bottom:6px}
+  .drow .dname{flex:0 0 100%!important;order:-1;line-height:1.3}
+  .dhead span:last-child{padding-right:10px}
+  .stack div{font-size:.78rem}
+}
+</style>
+</head>
+<body>
+<div id="tip" role="tooltip"></div>
+
+<header class="wrap">
+  <div class="kicker">הפורום הכלכלי העולמי · Future of Jobs Report 2027 · דצמבר 2026</div>
+  <h1>AI כמעט לא משנה את <em>מספר</em> המשרות. הוא משנה <em>אילו</em> משרות יש.</h1>
+  <p class="lede">ולכן הדוח כולו מתנקז לשאלה אחת. האם ארגונים יצליחו להעביר אנשים מתפקיד שנעלם לתפקיד שגדל, מהר מספיק.</p>
+  <p class="caveat">זה לא תחזית. זה מה שיותר מ-1,500 מעסיקים גדולים, עם 500 עובדים ומעלה, ב-28 ענפים וב-55 כלכלות, מצפים ומתכננים לעשות עד 2032. הסקר נערך בין מאי לספטמבר 2026.</p>
+  <div class="tiles">
+    <div class="glass tile reveal"><div class="big num">217M</div><div class="lab">משרות חדשות עד 2032</div></div>
+    <div class="glass tile reveal"><div class="big num">128M</div><div class="lab">משרות שייעלמו</div></div>
+    <div class="glass tile reveal"><div class="big num" style="color:var(--s1)">‎+89M</div><div class="lab">נטו, 6% מהמשרות של היום</div></div>
+    <div class="glass tile reveal"><div class="big num">40%</div><div class="lab">מהמיומנויות המרכזיות ישתנו תוך חמש שנים</div></div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section>
+  <div class="sec-k">בקיצור</div>
+  <h2>שבע תובנות</h2>
+  <div class="insights">
+    <div class="glass ins reveal"><b>AI יוצר כמעט בדיוק כמה שהוא מוחק</b><span>19 מיליון משרות חדשות מול 18 מיליון שנעלמות. אבל התנועה עצמה כמעט הוכפלה לעומת הדוח הקודם.</span></div>
+    <div class="glass ins reveal"><b>הפתרון של המעסיקים הוא לשנות מבפנים</b><span>59% מתכננים לשנות את המשימות שעובדים עושים, ו-50% להעביר עובדים מתפקיד שמצטמצם לתפקיד שגדל.</span></div>
+    <div class="glass ins reveal"><b>אוריינות AI במקום הראשון, אבל רוב הרשימה אנושית</b><span>שבע מעשר המיומנויות המובילות הן לא טכנולוגיות. גמישות, חשיבה אנליטית, יצירתיות, מנהיגות וסקרנות.</span></div>
+    <div class="glass ins reveal"><b>הפער בהכשרה מתרחב</b><span>מתוך 100 עובדים, 64 יצטרכו הכשרה עד 2032 (בדוח הקודם 59), ו-14 כנראה לא יקבלו אותה (בדוח הקודם 11).</span></div>
+    <div class="glass ins reveal"><b>לתפקיד שנעלם יש שכנים בצרה</b><span>44% מהתפקידים הכי קרובים לתפקיד שנעלם, נעלמים גם הם. כשש מכל עשר דרכי מעבר דורשות לעבור לתחום אחר.</span></div>
+    <div class="glass ins reveal"><b>התואר האקדמי מאבד מעמד</b><span>רק 23% מהמעסיקים רואים בו דרך עיקרית לבדוק מיומנויות. ב-2023 זה היה 45%.</span></div>
+    <div class="glass ins reveal" style="grid-column:1/-1"><b>שחיקת מיומנויות היא הסיכון שהכי פחות מטפלים בו</b><span>53% מהמעסיקים רואים את הסכנה שעובדים יאבדו יכולות כי AI עושה את החשיבה בשבילם. רק 29% עושים משהו נגדה.</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-k">משרות</div>
+  <h2>באחוזים, טכנולוגיה. במספרים, עבודה פיזית וטיפול באנשים.</h2>
+  <p class="answer">מומחי AI גדלים מהר, אבל מבסיס קטן. עובדי חקלאות גדלים לאט, אבל יש מהם מאות מיליונים. ומה שהכי מתכווץ זה עבודה משרדית, וגם, לראשונה, חלק מעבודת התוכנה.</p>
+  <div class="glass reveal">
+    <h3>הכי מהר באחוזים, צמיחה נטו 2027 עד 2032</h3>
+    <div class="dhead"><span>גדלים</span><span>מתכווצים</span></div>
+    <div class="div" id="jobs"></div>
+    <div class="src">מקור, איור 2.1 בדוח. אחוז מכוח העבודה הנוכחי בכל תפקיד.</div>
+  </div>
+  <div class="grid2" style="margin-top:18px">
+    <div class="glass reveal">
+      <h3>הכי הרבה משרות חדשות, במיליונים</h3>
+      <div class="bars" id="absGrow"></div>
+      <p class="src">15 התפקידים שהכי גדלים במספרים יוסיפו יחד 81 מיליון משרות.</p>
+    </div>
+    <div class="glass reveal">
+      <h3>הכי הרבה משרות שנעלמות, במיליונים</h3>
+      <div class="bars" id="absDecl"></div>
+      <p class="src">15 התפקידים שהכי מתכווצים יאבדו יחד 31 מיליון משרות.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-k">מי מזיז את המספרים</div>
+  <h2>הטכנולוגיה מזיזה הכי הרבה אנשים, לשני הכיוונים</h2>
+  <p class="answer">127 מיליון משרות שזזות בשביל נטו של 23 מיליון. ולכן הדוח מזהיר שהטכנולוגיה דורשת יותר תשומת לב ממה שהנטו שלה מרמז.</p>
+  <div class="glass reveal">
+    <table>
+      <thead><tr><th>משפחת המגמות</th><th>נוצרות</th><th>נעלמות</th><th>נטו</th><th style="width:34%">יחס</th></tr></thead>
+      <tbody id="churn"></tbody>
+    </table>
+    <div class="src">במיליוני משרות. מקור, איור 2.5 בדוח. כחול משרות שנוצרות, כתום משרות שנעלמות.</div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-k">מיומנויות</div>
+  <h2>מה שהכי צריך הוא גם מה שהכי קשה למצוא</h2>
+  <p class="answer">שתי מיומנויות ה-AI בראש בשתי הרשימות. ומיד אחריהן, אותן מיומנויות אנושיות. מי שמחכה לגייס אותן מבחוץ, ייתקע.</p>
+  <div class="grid2">
+    <div class="glass reveal">
+      <h3>מיומנויות ליבה היום, אחוז המעסיקים</h3>
+      <div class="bars" id="core"></div>
+      <div class="src">כחול טכנולוגיה, ירוק מיומנויות אנושיות ועסקיות. מקור, איור 3.3.</div>
+    </div>
+    <div class="glass reveal">
+      <h3>הכי קשה לגייס, אחוז המעסיקים</h3>
+      <div class="bars" id="hard"></div>
+      <div class="src">מקור, איור 3.10.</div>
+      <div style="margin-top:26px">
+        <div class="stat num">82%</div>
+        <div class="k">מהמעסיקים מצפים שהשימוש באוריינות AI יעלה עד 2032. רק 5% מצפים לירידה.</div>
+      </div>
+      <div style="margin-top:18px">
+        <div class="stat num">17% ← 13%</div>
+        <div class="k">ירידה בשיעור המעסיקים שרואים בתכנות מיומנות ליבה, בין הדוח הקודם לזה.</div>
+      </div>
+    </div>
+  </div>
+  <div class="grid3" style="margin-top:18px">
+    <div class="glass reveal"><div class="stat num">7 <small>שעות</small></div><div class="k">להגיע לרמת מתחיל באוריינות AI, לפי Coursera. רמה מתקדמת בערך 20 שעות.</div></div>
+    <div class="glass reveal"><div class="stat num">136 <small>שעות</small></div><div class="k">רק לרמת מתחיל ביישום AI, אוטומציה ונתונים. ההבנה מהירה, היישום ארוך.</div></div>
+    <div class="glass reveal"><div class="stat num">39% ← 40%</div><div class="k">השינוי במיומנויות התייצב, אבל גבוה. ומי שמתכנן להכשיר יותר עובדים, מצפה לפחות טלטלה.</div></div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-k">הכשרה</div>
+  <h2>אם העולם היה 100 עובדים</h2>
+  <p class="answer">יותר עובדים מאי פעם עוברים הכשרה, 59% לעומת 41% ב-2023. אבל הצורך גדל מהר יותר.</p>
+  <div class="glass reveal">
+    <div class="tabs" role="group" aria-label="בחירת קבוצה">
+      <button class="tab" aria-pressed="true" data-set="global">העולם</button>
+      <button class="tab" aria-pressed="false" data-set="israel">ישראל</button>
+      <button class="tab" aria-pressed="false" data-set="bank">בנקאות ושוק ההון</button>
+    </div>
+    <div class="wafwrap">
+      <div class="waffle" id="waffle" aria-hidden="true"></div>
+      <div class="legend" id="wlegend"></div>
+    </div>
+    <div class="src" id="wnote">מקור, איור 3.15 ועמודי הפרופילים בדוח.</div>
+  </div>
+  <div class="grid3" style="margin-top:18px">
+    <div class="glass reveal"><div class="stat num">54%</div><div class="k">מהמעסיקים מצפים שההכשרה תחזיר את עצמה רק אחרי חצי שנה או יותר. רק 14% מצפים לזה תוך שלושה חודשים.</div></div>
+    <div class="glass reveal"><div class="stat num">4% <small>מול</small> 10%</div><div class="k">מודעות דרושים בארה״ב שמציעות הכשרה, בתפקידים הכי חשופים ל-AI מול הכי פחות חשופים (Indeed).</div></div>
+    <div class="glass reveal"><div class="stat" style="font-size:1.5rem">שחיקה פוגעת, שייכות עוזרת</div><div class="k">זמן מוקדש ללמידה ותמיכה של עמיתים מנבאים הצלחה בפיתוח מיומנות יותר מתמיכה של המנהל (BetterUp).</div></div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-k">מעברים בין תפקידים, פרק חדש בדוח</div>
+  <h2>הבניין הצמוד גם הוא בסכנה</h2>
+  <p class="answer">מי שעובד בתפקיד שנעלם יחפש קודם תפקיד דומה. אבל לרוב גם התפקיד הדומה נעלם. קופאים הכי קרובים לפקידי בנק, ועוזרים אדמיניסטרטיביים לעוזרים בכירים. ארבעתם ברשימת המתכווצים הכי מהר.</p>
+  <div class="grid4">
+    <div class="glass reveal"><div class="stat num">44% <small>מול</small> 11%</div><div class="k">מהתפקידים הכי קרובים שגם הם מתכווצים, לתפקיד שנעלם מול תפקיד שגדל.</div></div>
+    <div class="glass reveal"><div class="stat num">6 <small>מ-10</small></div><div class="k">דרכים מתפקיד שנעלם לתפקיד שגדל עוברות למשפחת תפקידים אחרת.</div></div>
+    <div class="glass reveal"><div class="stat num">13 <small>מול</small> 8</div><div class="k">מיומנויות חשובות בתפקיד שגדל לעומת תפקיד שנעלם, בחציון.</div></div>
+    <div class="glass reveal"><div class="stat num">76% <small>מול</small> 25%</div><div class="k">חשיבה אנליטית ומערכתית חשובה בתפקידים שגדלים מול אלה שנעלמים. הפער הגדול מכל המיומנויות.</div></div>
+  </div>
+  <div class="glass reveal" style="margin-top:18px">
+    <h3>והחדשות הטובות</h3>
+    <p class="muted" style="margin:0">כשמכניסים לחישוב איך המיומנויות ישתנו עד 2032, 38% מהדרכים מתפקיד שנעלם לתפקיד שגדל מתקרבות, ורק 30% מתרחקות. מה שמקרב אותן זה כמעט רק מיומנויות אנושיות, חשיבה אנליטית, סקרנות וחשיבה יצירתית. אבל 96% מהדרכים עדיין ידרשו לפחות מיומנות חדשה אחת. ובשוק עצמו, לפי LinkedIn, רק 26% מהגיוסים ב-2025 הגיעו מענף אחר, לעומת 30.4% ב-2022, למרות ש-74% מהמועמדויות הן לענף אחר.</p>
+  </div>
+</section>
+
+<section>
+  <div class="sec-k">אסטרטגיה</div>
+  <h2>לא לגייס ולא לפטר. לשנות מבפנים.</h2>
+  <p class="answer">יותר מ-95% מהמעסיקים בכל ענף רואים בהון האנושי חסם לשינוי. והתשובה שלהם היא קודם כול העברה של מי שכבר יש.</p>
+  <div class="grid2">
+    <div class="glass reveal">
+      <h3>מה המעסיקים מתכננים, אחוז המעסיקים</h3>
+      <div class="bars" id="strat"></div>
+      <div class="src">כחול העברה פנימית, ירוק גיוס והרחבה, כתום צמצום. מקור, איור 5.3.</div>
+    </div>
+    <div class="glass reveal">
+      <h3>איך יבדקו מיומנויות בגיוס, אחוז המעסיקים</h3>
+      <div class="bars" id="assess"></div>
+      <div class="src">מקור, איור 5.8. תואר אקדמי ירד מ-45% ב-2023 ו-43% ב-2025.</div>
+      <div style="margin-top:22px">
+        <div class="stat num">12%</div>
+        <div class="k">בלבד חושבים שצינורות הגיוס הרגילים יספיקו. 49% רואים בצעירים ובוגרים טריים מאגר שנהיה חשוב יותר.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-k">AI בעבודה</div>
+  <h2>79% מהתפקידים יעבדו עם AI עד 2032</h2>
+  <p class="answer">בתפקידים שגדלים AI יעבוד בעיקר לצד האדם. בתפקידים שנעלמים, בעיקר במקומו.</p>
+  <div class="glass reveal">
+    <h3>כמה עמוק AI ייכנס, אחוז התפקידים</h3>
+    <div class="stack" id="deploy" role="img" aria-label="15% עזרה במשימות, 25% תהליך חצי אוטומטי, 22% אוטומציה עם בדיקה קבועה, 16% אוטומציה עם התערבות בתקלות בלבד, 21% בלי הטמעה או בלי חזון"></div>
+    <div class="keyrow" id="deployKey"></div>
+    <div class="src">מקור, איור 5.11. בתפקידים שגדלים 44% עזרה מול 35% אוטומציה. בתפקידים שנעלמים 48% אוטומציה מול 27% עזרה.</div>
+  </div>
+  <div class="grid2" style="margin-top:18px">
+    <div class="glass reveal">
+      <h3>מה יהפוך את AI לתוצאות, אחוז המעסיקים</h3>
+      <div class="bars" id="aistrat"></div>
+      <div class="src">מקור, איור 5.13.</div>
+    </div>
+    <div class="glass reveal">
+      <h3>הסיכונים, רואים מול מטפלים</h3>
+      <div id="risks"></div>
+      <div class="src">אפור רואים ולא מטפלים, כחול מטפלים באופן פעיל. מקור, איור 5.14.</div>
+    </div>
+  </div>
+  <h3 style="margin-top:30px">המשימות החדשות, במילים של המעסיקים</h3>
+  <div class="grid4">
+    <div class="glass reveal"><div class="stat num">44%</div><div class="k"><b style="color:var(--ink)">להשתמש</b> במה ש-AI מוציא. לפרש, להחליט, להתאים שירות אישית.</div></div>
+    <div class="glass reveal"><div class="stat num">30%</div><div class="k"><b style="color:var(--ink)">להפעיל</b> AI. לנהל ולפקח על סוכנים ועל צוותים של אנשים ו-AI.</div></div>
+    <div class="glass reveal"><div class="stat num">28%</div><div class="k"><b style="color:var(--ink)">לעצב</b> AI. לבנות ולאמן כלים, ולתכנן מחדש את העבודה סביבם.</div></div>
+    <div class="glass reveal"><div class="stat num">28%</div><div class="k"><b style="color:var(--ink)">לוודא</b>. לבדוק ולתקן תוצרים. "לדעת מתי המכונה טועה, ושתהיה לך הסמכות להתערב".</div></div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-k">פרופילים</div>
+  <h2>ישראל ובנקאות</h2>
+  <p class="answer">פרופיל של מדינה או ענף מתפרסם כשיש לפחות 20 משיבים. אז כדאי לקרוא את המספרים ככיוון, לא כמדידה מדויקת.</p>
+  <div class="grid2">
+    <div class="glass prof reveal">
+      <span class="tag">ישראל</span>
+      <ul>
+        <li><b>44% מהמיומנויות ישתנו עד 2032</b>, לעומת 40% בעולם.</li>
+        <li><b>ריבית גבוהה ו-AI</b> הן המגמות המובילות, כל אחת ב-41%. ומי שבחר ב-AI רואה בו בממוצע השפעה מעט שלילית על הצמיחה, כשבעולם הרוב המוחלט רואה אותו כחיובי.</li>
+        <li><b>מנהלי מכירות וקשרי לקוחות ‎+29%</b> (בעולם ‎+14%). מפתחי תוכנה ‎−19% (בעולם ‎+8%). עוזרים אדמיניסטרטיביים ‎−43%.</li>
+        <li><b>78% מדרגים את החסם האנושי</b> גבוה או גבוה מאוד (בעולם 71%).</li>
+        <li><b>במדיניות ממשלתית, קודם כול גמישות בגיוס ובפיטורים.</b> 78% מול 36% בעולם.</li>
+      </ul>
+    </div>
+    <div class="glass prof reveal">
+      <span class="tag">בנקאות ושוק ההון</span>
+      <ul>
+        <li><b>65% בחרו ב-AI</b> כמגמה מובילה (בעולם 60%), ו-47% בריבית גבוהה (בעולם 28%).</li>
+        <li><b>אוריינות AI היא מיומנות הליבה המובילה, 61%</b> (בעולם 53%). אוריינות פיננסית 31% (בעולם 20%).</li>
+        <li><b>מומחי AI ‎+41%, מדעני נתונים ‎+26%.</b> רואי חשבון ‎−15%, עוזרים אדמיניסטרטיביים ‎−18%.</li>
+        <li><b>רק 37% מצפים שכוח העבודה בענף יגדל</b> (בעולם 49%), מהנמוכים מכל הענפים.</li>
+        <li><b>59% מתכננים להעביר עובדים</b> מתפקיד שמצטמצם לתפקיד שגדל, האסטרטגיה המובילה בענף. והכשרה היא הפרקטיקה המועדפת כדי למצוא אנשים (48%).</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <div class="glass">
+    <h3 style="color:var(--ink)">על המספרים</h3>
+    <ul>
+      <li>אלה ציפיות ותוכניות של מעסיקים גדולים, לא תחזית. הדוח עצמו אומר שעד אמצע 2026 כמעט אין ראיות לכך ש-AI כבר מחק משרות בקנה מידה של כל המשק.</li>
+      <li>חישובי המשרות מכסים 1.48 מיליארד עובדים, בערך 48% מהתעסוקה בעולם, בלי עסקים קטנים ובלי הכלכלה הלא פורמלית.</li>
+      <li>ניתוח המעברים בין תפקידים מבוסס על O*NET, מאגר של משרד העבודה האמריקאי. נתונים משלימים מ-Coursera, LinkedIn, Indeed, ADP, BetterUp, Workhuman ו-NVIDIA מתארים את המשתמשים של כל פלטפורמה.</li>
+    </ul>
+    <p style="margin-bottom:0">המקור, <a href="https://www.weforum.org/reports/the-future-of-jobs-report-2027/">Future of Jobs Report 2027</a>, World Economic Forum, דצמבר 2026. הגרפים בעמוד שורטטו מחדש מהנתונים שבדוח. סיכום, אבי לוי.</p>
+  </div>
+</footer>
+
+<script>
+const LRM='\u200e';
+const fmt=(v,suf='%')=>(v<0?LRM+'−':'')+Math.abs(v)+suf;
+
+function bars(id,rows,max,suf='%',fixed=false){
+  const el=document.getElementById(id);
+  const top=fixed?max:Math.max(...rows.map(r=>Math.abs(r[1])));
+  el.innerHTML=rows.map(([l,v,cls,tip])=>{
+    const w=Math.abs(v)/top*78;
+    return `<div class="bar ${cls||''}" data-tip="${tip||l+', '+fmt(v,suf)}"><div class="lbl">${l}</div><div class="track"><div class="fill" style="width:${w}%"></div><div class="val" style="right:calc(${w}% + 8px)">${fmt(v,suf)}</div></div></div>`;
+  }).join('');
+}
+
+/* jobs diverging */
+const grow=[['מומחי ניהול אבטחה',44],['מומחי אוטומציה של תהליכים',43],['מומחי AI ולמידת מכונה',38],['מומחי IoT',35],['מומחי מחסני נתונים',35],['אנליסטים של אבטחת מידע',34],['אחיות ואחים',33]];
+const decl=[['עובדי דואר',-30],['פקידי הזנת נתונים',-26],['פקידי מלאי ורישום',-25],['מפתחי אתרים',-22],['בודקי תוכנה',-16],['קופאים',-16],['טלמרקטינג',-14]];
+document.getElementById('jobs').innerHTML=grow.map((g,i)=>{const d=decl[i];return `<div class="drow">
+  <div class="side gro" data-tip="${g[0]}, ${fmt(g[1])}"><span class="dname" style="flex:1">${g[0]}</span><span class="dfill" style="width:${g[1]/44*45}%"></span><span class="dval num">${fmt(g[1])}</span></div>
+  <div class="side dec" data-tip="${d[0]}, ${fmt(d[1])}"><span class="dfill" style="width:${-d[1]/44*45}%"></span><span class="dval num">${fmt(d[1])}</span><span class="dname" style="flex:1">${d[0]}</span></div></div>`}).join('');
+
+bars('absGrow',[['עובדי חקלאות',12],['בעלי מקצוע בבנייה',10],['אחיות ואחים',8],['גננים ועובדי משתלות',8],['מלצרים ועובדי מזון ומשקאות',7]],12,'M');
+bars('absDecl',[['קופאים',11,'neg'],['פקידי מלאי ורישום',5,'neg'],['עוזרים אדמיניסטרטיביים',5,'neg']],12,'M');
+
+/* churn */
+const churn=[['טכנולוגיה',75,52,23],['דמוגרפיה',33,11,22],['גיאופוליטיקה וגיאוכלכלה',21,5,16],['אקלים ואנרגיה',11,1,10],['מאקרו כלכלה',10,11,-1]];
+document.getElementById('churn').innerHTML=churn.map(([n,c,d,net])=>`<tr><td>${n}</td><td class="n">${c}</td><td class="n">${d}</td><td class="n" style="color:${net<0?'var(--s3)':'var(--s1)'}">${net<0?LRM+'−'+(-net):LRM+'+'+net}</td>
+<td><div class="mini" data-tip="${n}, ${c} מיליון נוצרות, ${d} מיליון נעלמות"><i style="width:${c/127*100}%;background:var(--s1)"></i><i style="width:${d/127*100}%;background:var(--s3)"></i></div></td></tr>`).join('');
+
+bars('core',[['אוריינות AI',53],['יישום AI, אוטומציה ונתונים',52],['גמישות, הסתגלות וחוסן',46,'alt'],['חשיבה אנליטית ומערכתית',45,'alt'],['חשיבה יצירתית',42,'alt'],['מנהיגות והשפעה',39,'alt'],['סקרנות ולמידה לאורך החיים',39,'alt'],['שיתוף פעולה',39,'alt'],['אוריינות טכנולוגית (בלי AI)',33],['שירות ואוריינטציה לשירות',31,'alt']],60);
+bars('hard',[['יישום AI, אוטומציה ונתונים',33],['אוריינות AI',33],['חשיבה יצירתית',23,'alt'],['סייבר ורשתות',22],['מנהיגות והשפעה',21,'alt'],['חשיבה אנליטית ומערכתית',21,'alt']],40);
+
+bars('strat',[['לשנות את המשימות בתפקידים',59],['להעביר עובדים לתפקידים שגדלים',50],['להעביר תפקידים בין מיקומים',30],['להגדיל גיוס קבועים',25,'alt'],['להאט או להקפיא גיוס',22,'neg'],['להגדיל מיקור חוץ',20,'alt'],['לצמצם דרך עזיבה טבעית',18,'neg'],['לפטר',17,'neg']],65);
+bars('assess',[['ניסיון עבודה',64],['מבחנים פנימיים',52],['תעודות מקצועיות',42],['פרופיל פסיכומטרי',25],['תואר אקדמי',23,'neg'],['התמחות מעשית',20],['קורסים מקוונים',14]],70);
+bars('aistrat',[['לבנות יכולת אצל העובדים',44],['לחבר AI למערכות ולנתונים',42],['אוטומציה למשימות קיימות',38],['לשפר נתונים ותשתית',33],['לתכנן מחדש את העבודה',26],['ליישר מדדים ותמריצים',20]],50);
+
+/* risks */
+const risks=[['תוצרים לא אמינים',41,43],['פערים באחריות ובפיקוח',40,41],['שחיקת מיומנויות',53,29]];
+document.getElementById('risks').innerHTML=`<div class="pair"><div class="lbl">שימוש לרעה בידי עובדים</div><div class="pb" id="r0"></div></div>`+risks.map((r,i)=>`<div class="pair"><div class="lbl">${r[0]}</div><div class="pb" id="r${i+1}"></div></div>`).join('');
+bars('r0',[['מטפלים',47]],53,'%',true);
+risks.forEach((r,i)=>bars('r'+(i+1),[['רואים',r[1],'ctx'],['מטפלים',r[2]]],53,'%',true));
+
+/* deployment */
+const dep=[[15,'עזרה במשימות מסוימות','#338ced'],[25,'תהליך חצי אוטומטי, אדם מפקח','#00a888'],[22,'אוטומציה מלאה, אדם בודק קבוע','#e76624'],[16,'אוטומציה מלאה, אדם רק בתקלות','#f2a14f'],[21,'בלי הטמעה או בלי חזון עדיין','#3a4456']];
+document.getElementById('deploy').innerHTML=dep.map(([v,l,c])=>`<div style="flex:${v};background:${c};${c==='#3a4456'?'color:#eef2f8':''}" data-tip="${l}, ${v}%">${v}%</div>`).join('');
+document.getElementById('deployKey').innerHTML=dep.map(([v,l,c])=>`<div><i style="background:${c}"></i>${l}</div>`).join('');
+
+/* waffle */
+const sets={
+  global:{d:[36,31,19,14],note:'העולם. בדוח הקודם 41 לא צריכים הכשרה ו-11 כנראה לא יקבלו אותה. מקור, איור 3.15.'},
+  israel:{d:[34,34,21,11],note:'ישראל, מעמ׳ 160 בדוח. מדגם של 20 משיבים ומעלה.'},
+  bank:{d:[32,33,20,14],note:'בנקאות ושוק ההון, מעמ׳ 258 בדוח. מדגם של 20 משיבים ומעלה.'}
+};
+const cats=[['לא צריכים הכשרה משמעותית','var(--ctx)'],['יוכשרו בתוך התפקיד','var(--s1)'],['יוכשרו ויעברו לתפקיד אחר','var(--s2)'],['כנראה לא יקבלו הכשרה','var(--s3)']];
+const waf=document.getElementById('waffle');
+waf.innerHTML='<i></i>'.repeat(100);
+function setW(k){
+  const d=sets[k].d; let idx=0; const cells=waf.children;
+  d.forEach((n,ci)=>{for(let j=0;j<n;j++){cells[idx].style.background=cats[ci][1];cells[idx].style.transitionDelay=(idx*6)+'ms';idx++;}});
+  document.getElementById('wlegend').innerHTML=d.map((n,ci)=>`<div class="lg"><i style="background:${cats[ci][1]}"></i><b>${n}</b><span>${cats[ci][0]}</span></div>`).join('');
+  document.getElementById('wnote').textContent=sets[k].note;
+  document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-pressed',t.dataset.set===k));
+}
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>setW(t.dataset.set)));
+setW('global');
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* tooltip */
+const tip=document.getElementById('tip');
+document.addEventListener('pointermove',e=>{
+  const t=e.target.closest('[data-tip]');
+  if(!t){tip.style.opacity=0;return}
+  tip.textContent=t.dataset.tip;tip.style.opacity=1;
+  const x=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8);
+  tip.style.left=x+'px';tip.style.top=(e.clientY+16)+'px';
+});
+</script>
+</body>
+</html>
