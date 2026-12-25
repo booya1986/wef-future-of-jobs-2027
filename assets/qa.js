@@ -137,10 +137,13 @@
 
   /* UI */
   const css = `
-  #qa-btn{position:fixed;left:20px;bottom:20px;z-index:60;display:flex;align-items:center;gap:9px;padding:13px 20px 13px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:linear-gradient(135deg,#3f97f2,#2a74cc);color:#fff;font:600 .95rem Heebo,sans-serif;cursor:pointer;box-shadow:0 10px 30px rgba(10,40,90,.55),inset 0 1px 0 rgba(255,255,255,.25);transition:transform .18s cubic-bezier(.2,.8,.2,1),box-shadow .18s,opacity .2s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
-  #qa-btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(10,40,90,.65),inset 0 1px 0 rgba(255,255,255,.25)}
-  #qa-btn:active{transform:scale(.95)}
-  #qa-btn[aria-expanded="true"]{opacity:0;pointer-events:none;transform:scale(.9)}
+  #qa-btn{position:fixed;left:0;top:50%;z-index:60;display:flex;flex-direction:column;align-items:center;gap:12px;padding:14px 9px 16px 10px;border-radius:0 18px 18px 0;border:1px solid rgba(255,255,255,.14);border-left:0;background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.04));-webkit-backdrop-filter:blur(16px) saturate(140%);backdrop-filter:blur(16px) saturate(140%);color:#e8eef7;font:600 .86rem Heebo,sans-serif;letter-spacing:.02em;cursor:pointer;box-shadow:0 12px 34px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.12);transform:translate(-4px,-50%);transition:transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s,background .28s,opacity .2s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+  #qa-btn .qi{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#4aa3ff,#2a74cc);color:#fff;box-shadow:0 0 0 4px rgba(51,140,237,.16),0 6px 16px rgba(42,116,204,.5)}
+  #qa-btn .ql{writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap;line-height:1}
+  #qa-btn kbd{font:600 .72rem ui-monospace,SFMono-Regular,Menlo,monospace;color:#aab6c8;border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:1px 6px;background:rgba(255,255,255,.05)}
+  #qa-btn:hover,#qa-btn:focus-visible{transform:translate(0,-50%);background:linear-gradient(160deg,rgba(255,255,255,.17),rgba(255,255,255,.06));box-shadow:0 16px 40px rgba(0,0,0,.45),0 0 0 1px rgba(74,163,255,.35),inset 0 1px 0 rgba(255,255,255,.16);outline:none}
+  #qa-btn:active{transform:translate(0,-50%) scale(.96)}
+  #qa-btn[aria-expanded="true"]{opacity:0;pointer-events:none;transform:translate(-100%,-50%)}
   #qa-backdrop{position:fixed;inset:0;z-index:60;background:rgba(4,8,16,.5);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .25s}
   #qa-backdrop.open{opacity:1;pointer-events:auto}
   #qa{position:fixed;left:20px;bottom:20px;z-index:61;width:min(470px,calc(100vw - 40px));height:min(660px,calc(100dvh - 40px));display:flex;flex-direction:column;border-radius:22px;background:rgba(16,24,38,.92);backdrop-filter:blur(22px) saturate(140%);-webkit-backdrop-filter:blur(22px) saturate(140%);border:1px solid rgba(255,255,255,.12);box-shadow:0 30px 80px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.08);overflow:hidden;opacity:0;transform:translateY(16px) scale(.97);transform-origin:bottom left;pointer-events:none;visibility:hidden;transition:opacity .22s,transform .28s cubic-bezier(.2,.8,.2,1),visibility 0s .28s}
@@ -191,10 +194,12 @@
   @keyframes qa-spin{to{transform:rotate(360deg)}}
   .qa-flash{outline:2px solid #00a888;outline-offset:4px;border-radius:14px;transition:outline-color 1.2s}
   @media (max-width:640px){
-    #qa-btn{left:auto;right:50%;transform:translateX(50%);bottom:calc(14px + env(safe-area-inset-bottom))}
-    #qa-btn:hover{transform:translateX(50%)}
-    #qa-btn:active{transform:translateX(50%) scale(.95)}
-    #qa-btn[aria-expanded="true"]{transform:translateX(50%) scale(.9)}
+    #qa-btn{top:auto;left:14px;bottom:calc(16px + env(safe-area-inset-bottom));transform:none;padding:7px;border-radius:50%;border:1px solid rgba(255,255,255,.16)}
+    #qa-btn .ql,#qa-btn kbd{display:none}
+    #qa-btn .qi{width:42px;height:42px}
+    #qa-btn:hover,#qa-btn:focus-visible{transform:none}
+    #qa-btn:active{transform:scale(.94)}
+    #qa-btn[aria-expanded="true"]{transform:scale(.8)}
     #qa{left:0;right:0;bottom:0;width:100%;height:86dvh;border-radius:22px 22px 0 0;border-bottom:0;transform:translateY(100%);transform-origin:bottom center;padding-bottom:env(safe-area-inset-bottom)}
     #qa.open{transform:none}
     #qa .grab{display:block;width:40px;height:5px;border-radius:3px;background:rgba(255,255,255,.25);margin:8px auto 0}
@@ -208,7 +213,7 @@
   @media (prefers-reduced-motion:reduce){#qa,#qa-btn,#qa .hit,#qa-backdrop{transition:none!important;animation:none!important}}`;
   document.head.insertAdjacentHTML('beforeend', `<style>${css}</style>`);
   document.body.insertAdjacentHTML('beforeend', `
-  <button id="qa-btn" aria-expanded="false" aria-controls="qa"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>חיפוש בדוח</button>
+  <button id="qa-btn" aria-expanded="false" aria-controls="qa" aria-label="חיפוש בדוח" title="חיפוש בדוח (/)"><span class="qi"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><span class="ql">חיפוש בדוח</span><kbd>/</kbd></button>
   <div id="qa-backdrop"></div>
   <section id="qa" role="dialog" aria-label="חיפוש בדוח">
     <div class="grab"></div>
@@ -274,4 +279,5 @@
   box.querySelector('form').addEventListener('submit', e => { e.preventDefault(); box.querySelectorAll('.chips button').forEach(o => o.classList.toggle('on', o.textContent === input.value)); input.blur(); run(input.value); });
   box.querySelectorAll('.chips button').forEach(c => c.addEventListener('click', () => { box.querySelectorAll('.chips button').forEach(o => o.classList.toggle('on', o === c)); input.value = c.textContent; input.blur(); run(c.textContent); }));
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && box.classList.contains('open')) { toggle(false); btn.focus(); } });
+  document.addEventListener('keydown', e => { if (e.key === '/' && !box.classList.contains('open') && !/INPUT|TEXTAREA/.test(document.activeElement.tagName) && !e.metaKey && !e.ctrlKey) { e.preventDefault(); toggle(true); } });
 })();
