@@ -121,7 +121,33 @@ td.n{font-variant-numeric:tabular-nums;font-weight:600}
 .tab[aria-pressed="true"]{background:rgba(51,140,237,.22);color:var(--ink);border-color:rgba(51,140,237,.5)}
 .tab:focus-visible{outline:2px solid var(--s1);outline-offset:2px}
 .wafwrap{display:grid;grid-template-columns:minmax(220px,300px) 1fr;gap:30px;align-items:center}
-.waffle{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;direction:rtl}
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pgrp{padding:18px 16px 16px;border-radius:16px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.06)}
+.pgrp h4{margin:0 0 12px;font-size:1.05rem;color:var(--ink);display:flex;justify-content:space-between;align-items:baseline}
+.pgrp h4 small{font-size:.78rem;font-weight:400;color:var(--ink-2)}
+.pgrid{display:grid;grid-template-columns:repeat(10,1fr);gap:5px 3px;direction:rtl}
+.pgrid svg{width:100%;aspect-ratio:20/32;fill:var(--ctx);opacity:0;transform:translateY(6px);transition:fill .45s var(--ease),opacity .4s var(--ease),transform .4s var(--ease)}
+.in .pgrid svg{opacity:1;transform:none}
+.people[data-hl] .pgrid svg:not(.hl){opacity:.14}
+.pgrid svg.ghost{fill:none;stroke:rgba(255,255,255,.25);stroke-width:1.2}
+.pkey{display:flex;gap:14px;margin-top:14px;font-size:.88rem;color:var(--ink-2);flex-wrap:wrap}
+.pkey b{font-size:1.35rem;color:var(--ink);font-variant-numeric:tabular-nums;margin-left:4px}
+.pkey .warn b{color:var(--s3)}
+.plegend{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.plegend button{display:flex;align-items:center;gap:8px;font:inherit;font-size:.88rem;color:var(--ink-2);background:rgba(255,255,255,.03);border:1px solid var(--hair);border-radius:999px;padding:6px 14px 6px 12px;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .12s;-webkit-tap-highlight-color:transparent}
+.plegend button:hover,.plegend button[aria-pressed="true"]{color:var(--ink);background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.25)}
+.plegend button:active{transform:scale(.96)}
+.plegend i{width:10px;height:16px;border-radius:5px 5px 3px 3px}
+.ptabs{display:none}
+@media (max-width:900px){
+  .ptabs{display:flex}
+  .people{grid-template-columns:1fr}
+  .pgrp{display:none;padding:16px 14px}
+  .pgrp.on{display:block}
+  .pgrid{gap:6px 4px;max-width:420px;margin:0 auto}
+  .pgrp h4{display:none}
+}
+.waffle{display:none}
 .waffle i{aspect-ratio:1;border-radius:4px;background:var(--ctx);transition:background .45s var(--ease)}
 .legend{display:flex;flex-direction:column;gap:12px}
 .lg{display:grid;grid-template-columns:16px 3.2em 1fr;gap:10px;align-items:center}
@@ -161,7 +187,7 @@ footer ul{padding:0 18px 0 0}
 .reveal.in{opacity:1;transform:none}
 
 @media (prefers-reduced-motion:reduce){
-  .reveal,.bar .fill,.bar .val,.dfill,.waffle i{transition:none!important}
+  .reveal,.bar .fill,.bar .val,.dfill,.waffle i,.pgrid svg{transition:none!important}
 }
 @media (max-width:900px){
   .tiles,.grid4{grid-template-columns:repeat(2,1fr)}
@@ -305,16 +331,15 @@ footer ul{padding:0 18px 0 0}
   <h2>אם העולם היה 100 עובדים, 64 מהם יצטרכו הכשרה עד 2032</h2>
   <p class="answer">יותר עובדים מאי פעם עוברים הכשרה, 59% לעומת 41% ב-2023. אבל הצורך גדל מהר יותר.</p>
   <div class="glass reveal">
-    <div class="tabs" role="group" aria-label="בחירת קבוצה">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="pp" viewBox="0 0 20 32"><circle cx="10" cy="6" r="5.2"/><path d="M3.2 14.6a6.8 6.8 0 0 1 13.6 0V24a1.6 1.6 0 0 1-1.6 1.6h-1.4V30a1.8 1.8 0 0 1-1.8 1.8H8A1.8 1.8 0 0 1 6.2 30v-4.4H4.8A1.6 1.6 0 0 1 3.2 24z"/></symbol></svg>
+    <div class="tabs ptabs" role="group" aria-label="בחירת קבוצה">
       <button class="tab" aria-pressed="true" data-set="global">העולם</button>
       <button class="tab" aria-pressed="false" data-set="israel">ישראל</button>
       <button class="tab" aria-pressed="false" data-set="bank">בנקאות ושוק ההון</button>
     </div>
-    <div class="wafwrap">
-      <div class="waffle" id="waffle" aria-hidden="true"></div>
-      <div class="legend" id="wlegend"></div>
-    </div>
-    <div class="src" id="wnote">מקור, איור 3.15 ועמודי הפרופילים בדוח.</div>
+    <div class="people" id="people"></div>
+    <div class="plegend" id="plegend" role="group" aria-label="קטגוריות"></div>
+    <div class="src">מקור, איור 3.15 ועמודי הפרופילים בדוח (ישראל עמ׳ 160, בנקאות עמ׳ 258). בפרופילים של ישראל ובנקאות יש 20 משיבים ומעלה, אז כדאי לקרוא אותם ככיוון. בבנקאות המספרים בדוח מסתכמים ב-99 בגלל עיגול, ולכן דמות אחת ריקה.</div>
   </div>
   <div class="grid3" style="margin-top:18px">
     <div class="glass reveal"><div class="stat num">54%</div><div class="k">מהמעסיקים מצפים שההכשרה תחזיר את עצמה רק אחרי חצי שנה או יותר. רק 14% מצפים לזה תוך שלושה חודשים.</div></div>
@@ -480,24 +505,41 @@ const dep=[[15,'עזרה במשימות מסוימות','#338ced'],[25,'תהלי
 document.getElementById('deploy').innerHTML=dep.map(([v,l,c])=>`<div style="flex:${v};background:${c};${c==='#3a4456'?'color:#eef2f8':''}" data-tip="${l}, ${v}%">${v}%</div>`).join('');
 document.getElementById('deployKey').innerHTML=dep.map(([v,l,c])=>`<div><i style="background:${c}"></i>${l}</div>`).join('');
 
-/* waffle */
-const sets={
-  global:{d:[36,31,19,14],note:'העולם. בדוח הקודם 41 לא צריכים הכשרה ו-11 כנראה לא יקבלו אותה. מקור, איור 3.15.'},
-  israel:{d:[34,34,21,11],note:'ישראל, מעמ׳ 160 בדוח. מדגם של 20 משיבים ומעלה.'},
-  bank:{d:[32,33,20,14],note:'בנקאות ושוק ההון, מעמ׳ 258 בדוח. מדגם של 20 משיבים ומעלה.'}
-};
+/* people: 100 workers per group */
+const sets=[
+  {k:'global',name:'העולם',d:[36,31,19,14]},
+  {k:'israel',name:'ישראל',d:[34,34,21,11]},
+  {k:'bank',name:'בנקאות ושוק ההון',d:[32,33,20,14]}
+];
 const cats=[['לא צריכים הכשרה משמעותית','var(--ctx)'],['יוכשרו בתוך התפקיד','var(--s1)'],['יוכשרו ויעברו לתפקיד אחר','var(--s2)'],['כנראה לא יקבלו הכשרה','var(--s3)']];
-const waf=document.getElementById('waffle');
-waf.innerHTML='<i></i>'.repeat(100);
-function setW(k){
-  const d=sets[k].d; let idx=0; const cells=waf.children;
-  d.forEach((n,ci)=>{for(let j=0;j<n;j++){cells[idx].style.background=cats[ci][1];cells[idx].style.transitionDelay=(idx*6)+'ms';idx++;}});
-  document.getElementById('wlegend').innerHTML=d.map((n,ci)=>`<div class="lg"><i style="background:${cats[ci][1]}"></i><b>${n}</b><span>${cats[ci][0]}</span></div>`).join('');
-  document.getElementById('wnote').textContent=sets[k].note;
-  document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-pressed',t.dataset.set===k));
+const peopleEl=document.getElementById('people');
+peopleEl.innerHTML=sets.map((g,gi)=>{
+  let icons='',idx=0;
+  g.d.forEach((n,ci)=>{for(let j=0;j<n;j++){icons+=`<svg data-c="${ci}" style="fill:${cats[ci][1]};transition-delay:${idx*7}ms"><use href="#pp"/></svg>`;idx++;}});
+  for(;idx<100;idx++)icons+=`<svg class="ghost" style="transition-delay:${idx*7}ms"><use href="#pp"/></svg>`;
+  const need=g.d[1]+g.d[2]+g.d[3];
+  return `<div class="pgrp reveal${gi===0?' on':''}" data-set="${g.k}" role="img" aria-label="${g.name}. מתוך 100 עובדים, ${g.d.map((n,ci)=>n+' '+cats[ci][0]).join(', ')}">
+    <h4>${g.name}<small>מתוך 100 עובדים</small></h4>
+    <div class="pgrid">${icons}</div>
+    <div class="pkey"><span><b>${need}</b>יצטרכו הכשרה</span><span class="warn"><b>${g.d[3]}</b>כנראה לא יקבלו</span></div>
+  </div>`;}).join('');
+const pleg=document.getElementById('plegend');
+pleg.innerHTML=cats.map(([l,c],ci)=>`<button type="button" data-c="${ci}" aria-pressed="false"><i style="background:${c}"></i>${l}</button>`).join('');
+function hl(ci){
+  if(ci===null){peopleEl.removeAttribute('data-hl');}else{peopleEl.dataset.hl=ci;}
+  peopleEl.querySelectorAll('svg').forEach(s=>s.classList.toggle('hl',ci!==null&&s.dataset.c==ci));
+  pleg.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',ci!==null&&b.dataset.c==ci));
 }
-document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>setW(t.dataset.set)));
-setW('global');
+let pinned=null;
+pleg.querySelectorAll('button').forEach(b=>{
+  b.addEventListener('mouseenter',()=>{if(pinned===null)hl(b.dataset.c)});
+  b.addEventListener('mouseleave',()=>{if(pinned===null)hl(null)});
+  b.addEventListener('click',()=>{pinned=pinned===b.dataset.c?null:b.dataset.c;hl(pinned)});
+});
+document.querySelectorAll('.ptabs .tab').forEach(t=>t.addEventListener('click',()=>{
+  document.querySelectorAll('.ptabs .tab').forEach(o=>o.setAttribute('aria-pressed',o===t));
+  peopleEl.querySelectorAll('.pgrp').forEach(g=>{const on=g.dataset.set===t.dataset.set;g.classList.toggle('on',on);if(on)requestAnimationFrame(()=>g.classList.add('in'));});
+}));
 
 /* reveal */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
