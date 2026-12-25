@@ -139,13 +139,35 @@ h3,h2.h3{font-size:1.12rem;margin:0 0 14px;font-weight:700;line-height:1.7}
 .hr .ht{position:relative;height:14px;border-radius:7px;background:rgba(255,255,255,.05);overflow:hidden}
 .hr .hf{position:absolute;top:0;bottom:0;right:0;width:var(--w);border-radius:7px;transform:scaleX(0);transform-origin:right;transition:transform var(--d) linear .2s}
 .in .hr .hf{transform:scaleX(1)}
-.pcard{display:flex;flex-direction:column}
-.pcard .paths{margin:auto 0 14px;padding-top:14px}
-.pcard .keyline{margin-bottom:auto}
+.pcard{display:flex;flex-direction:column;grid-column:2;grid-row:1 / span 3}
+.pcard .pathsv{margin:6px 0 0}
 .paths{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;direction:rtl;margin:6px 0 2px}
 .paths svg{width:100%;height:auto;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
 .paths path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .55s var(--ease)}
 .in .paths path{stroke-dashoffset:0}
+.lanes{width:100%;height:auto;display:block;overflow:visible}
+.pex{list-style:none;margin:0 0 12px;padding:0;display:flex;flex-direction:column;gap:8px}
+.pex li{display:grid;grid-template-columns:auto auto 1fr;gap:4px 8px;align-items:center;font-size:.86rem;padding:8px 10px;border-radius:10px;background:rgba(255,255,255,.035)}
+.pex i{font-style:normal;color:var(--ink-3)}
+.pex .po-r{color:var(--ink-2)}
+.pex .pd-r{font-weight:700;color:var(--ink)}
+.pex .pd-r.g::before,.pex .pd-r.m::before,.pex .pd-r.n::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-left:6px;vertical-align:middle}
+.pex .pd-r.g::before{background:var(--s1)}
+.pex .pd-r.m::before{background:#c9a227}
+.pex .pd-r.n::before{background:var(--s3)}
+.pex em{grid-column:1/-1;font-style:normal;font-size:.78rem;color:var(--ink-3)}
+.lanes .lane{fill:rgba(255,255,255,.03);stroke:rgba(255,255,255,.08)}
+.lanes .lane.other{fill:rgba(51,140,237,.07);stroke:rgba(51,140,237,.25)}
+.lanes .ln-t{font:600 13px Heebo,sans-serif;fill:var(--ink-2);text-anchor:middle}
+.lanes .ln-n{font:800 30px Heebo,sans-serif;fill:var(--ink);text-anchor:middle;dominant-baseline:middle;opacity:0;transition:opacity .4s 1.3s}
+.lanes .ln-n.b{fill:#6fb0f5}
+.in .lanes .ln-n{opacity:1}
+.lanes .pl{fill:none;stroke-width:2.2;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .9s var(--ease)}
+.in .lanes .pl{stroke-dashoffset:0}
+.lanes .pe{opacity:0;transition:opacity .3s}
+.in .lanes .pe{opacity:1}
+.lanes .po{fill:#e76624;stroke:#0e1522;stroke-width:3}
+.lanes .po-t{font:700 9px sans-serif;fill:#fff}
 .dotrows{display:flex;flex-direction:column;gap:10px;margin:4px 0}
 .drow2{display:grid;grid-template-columns:6.5em 1fr;align-items:center;gap:10px;font-size:.88rem;color:var(--ink-2)}
 .drow2 .dots{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
@@ -328,7 +350,7 @@ footer ul{padding:0 18px 0 0}
 .reveal.in{opacity:1;transform:none}
 
 @media (prefers-reduced-motion:reduce){
-  .reveal,.bar .fill,.bar .val,.dfill,.waffle i,.pgrid svg,.ff,.fnet,.ring .rv,.sk10 i,.prow svg,.slope *,.hr .hf,.paths path,.drow2 .dots i,.tf,.tv,.dbl,.dbd,.dbv,.dvb,.dvv,.dvw{transition:none!important}
+  .reveal,.bar .fill,.bar .val,.dfill,.waffle i,.pgrid svg,.ff,.fnet,.ring .rv,.sk10 i,.prow svg,.slope *,.hr .hf,.paths path,.lanes *,.drow2 .dots i,.tf,.tv,.dbl,.dbd,.dbv,.dvb,.dvv,.dvw{transition:none!important}
 }
 @media (max-width:900px){
   .hero-viz{grid-template-columns:1fr}
@@ -360,6 +382,9 @@ footer ul{padding:0 18px 0 0}
   header{padding:54px 0 26px}
   .glass{padding:20px 18px;border-radius:16px}
   .grid2,.insights,.kis{grid-template-columns:1fr}
+  .pcard{grid-column:auto;grid-row:auto}
+  .pex li{grid-template-columns:auto 1fr}
+  .pex .po-r{grid-column:1/-1}
   .ki-stat{font-size:1.9rem}
   .tiles{gap:10px}
   .tile .big{font-size:1.9rem}
@@ -535,8 +560,15 @@ footer ul{padding:0 18px 0 0}
       </div>
       <div class="src">אחוז התפקידים הכי קרובים שמתכווצים בעצמם.</div></div>
     <div class="glass reveal pcard"><h3>6 מכל 10 דרכים לתפקיד שגדל עוברות למשפחת תפקידים אחרת</h3>
-      <div class="paths" id="mvPaths"></div>
-      <div class="keyline"><span><i style="background:var(--s1)"></i>עוברים למשפחה אחרת</span><span><i style="background:var(--ctx)"></i>נשארים באותה משפחה</span></div></div>
+      <div class="pathsv" id="mvPaths"></div>
+      <h4 class="ph">לאן הדרכים מובילות, דוגמאות מהדוח</h4>
+      <ul class="pex">
+        <li><span class="po-r">מפתחי Web ובודקי תוכנה</span><i>←</i><span class="pd-r g">מהנדסי Full Stack ומהנדסי פינטק</span><em>קרוב וצומח מהר</em></li>
+        <li><span class="po-r">סוקרים וחתמי ביטוח</span><i>←</i><span class="pd-r g">תפקידי נתונים וניהול סיכונים</span><em>קרוב וצומח מהר</em></li>
+        <li><span class="po-r">דוורים</span><i>←</i><span class="pd-r m">נהגי משלוחים</span><em>האפשרות הצומחת היחידה, והיא רחוקה</em></li>
+        <li><span class="po-r">קופאים</span><i>←</i><span class="pd-r n">אין תפקיד קרוב שגדל</span><em>הקרוב ביותר, פקידי בנק, נעלם גם הוא</em></li>
+      </ul>
+      <div class="src">כל קו הוא דרך אפשרית מתפקיד שנעלם לתפקיד שגדל, מתוך הדרכים שנבדקו בדוח. הדוגמאות מעמודים 70 ו-73.</div></div>
     <div class="glass reveal"><h3>תפקיד שגדל דורש 13 מיומנויות חשובות, תפקיד שנעלם רק 8</h3>
       <div class="dotrows" id="mvDots"></div>
       <div class="src">מספר המיומנויות שדורגו כחשובות, בחציון. כל נקודה היא מיומנות.</div></div>
@@ -777,10 +809,25 @@ const hrs=[['אוריינות AI, רמת מתחיל',7,'s2',''],['אוריינו
 $id('mvHours').innerHTML=hrs.map(([l,h,c,pre])=>{const d=Math.max(.4,h/136*3.2);return `<div class="hr"><div class="hl"><span>${l}</span><b class="num">${pre}<span class="count" data-to="${h}" data-dur="${Math.round(d*1000)}" data-lin="1">${h}</span> שעות</b></div><div class="ht"><i class="hf" style="--w:${Math.max(h/136*100,3)}%;--d:${d}s;background:${C[c]}"></i></div></div>`}).join('');
 
 /* 6 of 10 pathways change job family */
-const jump='<svg viewBox="0 0 40 40"><path pathLength="1" d="M34 32 C 24 32, 22 10, 8 10" stroke="var(--s1)"/><path pathLength="1" d="M14 4 L8 10 L14 16" stroke="var(--s1)"/></svg>';
-const stay='<svg viewBox="0 0 40 40"><path pathLength="1" d="M34 24 H8" stroke="#5d6a7e"/><path pathLength="1" d="M14 18 L8 24 L14 30" stroke="#5d6a7e"/></svg>';
-$id('mvPaths').innerHTML=Array.from({length:10},(_,i)=>(i<6?jump:stay).replace(/<path /g,`<path style="transition-delay:${i*90}ms" `)).join('');
-$id('mvPaths').setAttribute('role','img');$id('mvPaths').setAttribute('aria-label','6 מתוך 10 דרכים עוברות למשפחת תפקידים אחרת');
+/* 6 of 10 pathways: from a shrinking role (right) to growing roles (left), in the same job family or another one */
+(()=>{
+  const W=360,H=190,ox=330,oy=95,ex=162;
+  const same=[34,46,58,70], other=[118,129,140,151,162,173];
+  const curve=(y,c,i)=>`<path class="pl" pathLength="1" d="M${ox},${oy} C ${ox-110},${oy} ${ex+120},${y} ${ex},${y}" stroke="${c}" style="transition-delay:${i*90}ms"/><circle class="pe" cx="${ex}" cy="${y}" r="4.5" fill="${c}" style="transition-delay:${.5+i*.09}s"/>`;
+  $id('mvPaths').innerHTML=`<svg class="lanes" viewBox="0 0 ${W} ${H}" role="img" aria-label="מתוך 10 דרכים מתפקיד שנעלם לתפקיד שגדל, 4 נשארות באותה משפחת תפקידים ו-6 עוברות למשפחה אחרת">
+    <rect x="8" y="20" width="${W-16}" height="64" rx="10" class="lane"/>
+    <rect x="8" y="104" width="${W-16}" height="82" rx="10" class="lane other"/>
+    ${same.map((y,i)=>curve(y,'#7b8698',i)).join('')}
+    ${other.map((y,i)=>curve(y,'var(--s1)',i+4)).join('')}
+    <text x="82" y="46" class="ln-n">4</text>
+    <text x="82" y="72" class="ln-t">אותה משפחת תפקידים</text>
+    <text x="82" y="138" class="ln-n b">6</text>
+    <text x="82" y="166" class="ln-t">משפחת תפקידים אחרת</text>
+    <circle cx="${ox}" cy="${oy}" r="8" class="po"/>
+    <text x="${ox}" y="${oy+5}" class="po-t" text-anchor="middle">✕</text>
+  </svg>
+  <div class="keyline"><span><i style="background:#e76624"></i>נקודת המוצא, תפקיד שנעלם</span><span><i style="background:var(--s1)"></i>דרך לתפקיד שגדל במשפחה אחרת</span><span><i style="background:#7b8698"></i>דרך לתפקיד שגדל באותה משפחה</span></div>`;
+})();
 
 /* 13 vs 8 important skills */
 $id('mvDots').innerHTML=[['תפקיד שגדל',13,'s1'],['תפקיד שנעלם',8,'s3']].map(([l,n,c])=>`<div class="drow2"><span>${l}</span><div class="dots" role="img" aria-label="${l}, ${n} מיומנויות">${Array.from({length:n},(_,i)=>`<i style="background:${C[c]};transition-delay:${i*55}ms"></i>`).join('')}<b class="num">${n}</b></div></div>`).join('');
