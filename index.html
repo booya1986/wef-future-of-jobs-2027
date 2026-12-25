@@ -188,7 +188,7 @@ h3,h2.h3{font-size:1.12rem;margin:0 0 14px;font-weight:700;line-height:1.7}
 .tv{position:absolute;top:0;line-height:28px;right:calc(var(--w) + 10px);font-weight:700;opacity:0;transition:opacity .5s .7s}
 .in .tv{opacity:1}
 /* footer brand */
-.sitefoot{display:flex;align-items:center;gap:16px;margin-top:22px;padding:20px 24px;border-radius:20px;text-decoration:none;color:var(--ink);background:linear-gradient(135deg,rgba(51,140,237,.16),rgba(0,168,136,.08));border:1px solid rgba(255,255,255,.1);transition:transform .25s var(--ease),border-color .25s}
+.sitefoot{display:flex;align-items:center;gap:20px;margin-top:40px;padding:28px 32px;border-radius:20px;text-decoration:none;color:var(--ink);background:linear-gradient(135deg,rgba(51,140,237,.16),rgba(0,168,136,.08));border:1px solid rgba(255,255,255,.1);transition:transform .25s var(--ease),border-color .25s}
 .sitefoot:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.24)}
 .sitefoot:active{transform:scale(.99)}
 .sf-t{display:flex;flex-direction:column;line-height:1.4}
@@ -346,7 +346,8 @@ td.n{font-variant-numeric:tabular-nums;font-weight:600}
 .prof li{margin-bottom:8px;color:var(--ink-2)}
 .prof li b{color:var(--ink)}
 
-footer{padding:56px 0 120px;color:var(--ink-3);font-size:.9rem}
+footer.wrap{padding-top:40px;padding-bottom:56px;color:var(--ink-3);font-size:.9rem}
+.copy{margin:28px 0 0;padding-top:22px;border-top:1px solid var(--hair);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.82rem;color:var(--ink-3)}
 footer ul{padding:0 18px 0 0}
 
 #tip{position:fixed;pointer-events:none;z-index:10;background:#1a2333;color:var(--ink);border:1px solid var(--hair);border-radius:8px;padding:6px 10px;font-size:.85rem;opacity:0;transition:opacity .15s;max-width:260px}
@@ -383,7 +384,9 @@ footer ul{padding:0 18px 0 0}
   .ki .ex{grid-column:1/-1}
   .dbr,.dvr{grid-template-columns:34% 1fr;gap:8px}
   .task{grid-template-columns:1fr;gap:6px}
-  .sitefoot{flex-wrap:wrap;padding:18px}
+  .sitefoot{flex-wrap:wrap;gap:16px;margin-top:28px;padding:22px 20px}
+  footer.wrap{padding-top:32px;padding-bottom:96px}
+  .copy{flex-direction:column;gap:4px}
   .sf-cta{margin-inline-start:0;width:100%;text-align:center}
   .wrap{padding:0 18px}
   header{padding:54px 0 26px}
@@ -690,6 +693,7 @@ footer ul{padding:0 18px 0 0}
     <span class="sf-t"><b>אבי לוי</b><span>עוד תוכן על AI, למידה ועבודה באתר</span></span>
     <span class="sf-cta">לאתר של אבי <span aria-hidden="true">←</span></span>
   </a>
+  <div class="copy"><span>© 2026 אבי לוי</span><span>סיכום של Future of Jobs Report 2027, הפורום הכלכלי העולמי</span></div>
 </footer>
 
 <script>
