@@ -1,5 +1,6 @@
 /* Search the report: Hebrew or English questions, answered with passages from the report itself. No AI, no server. */
 (() => {
+  if (document.documentElement.classList.contains('embed-post')) return;
   /* Hebrew word -> English stems used in the report */
   const HE = {
     'משרה':['job','employment','role'],'משרות':['job','employment','role'],'תפקיד':['role','job','occupation'],'תפקידים':['role','job','occupation'],'עבודה':['work','job','employment'],'עובד':['worker','employee'],'עובדים':['worker','employee','workforce'],'מקצוע':['occupation','profession','role'],'מקצועות':['occupation','profession','role'],
