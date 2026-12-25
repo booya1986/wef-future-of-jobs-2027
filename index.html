@@ -16,7 +16,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#0b111c; --surface:#0e1522; --ink:#eef2f8; --ink-2:#a9b3c4; --ink-3:#7c8799;
+  --bg:#0b111c; --surface:#0e1522; --ink:#eef2f8; --ink-2:#a9b3c4; --ink-3:#8f9aad;
   --hair:rgba(255,255,255,.09); --grid:rgba(255,255,255,.06);
   --s1:#338ced; --s2:#00a888; --s3:#e76624; --ctx:#3a4456;
   --ease:cubic-bezier(.23,1,.32,1);
@@ -59,7 +59,7 @@ p{max-width:70ch}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-h3{font-size:1.12rem;margin:0 0 14px;font-weight:700}
+h3,h2.h3{font-size:1.12rem;margin:0 0 14px;font-weight:700;line-height:1.7}
 .src{font-size:.8rem;color:var(--ink-3);margin-top:14px}
 
 /* insights */
@@ -264,8 +264,8 @@ td.n{font-variant-numeric:tabular-nums;font-weight:600}
 .wafwrap{display:grid;grid-template-columns:minmax(220px,300px) 1fr;gap:30px;align-items:center}
 .people{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .pgrp{padding:18px 16px 16px;border-radius:16px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.06)}
-.pgrp h4{margin:0 0 12px;font-size:1.05rem;color:var(--ink);display:flex;justify-content:space-between;align-items:baseline}
-.pgrp h4 small{font-size:.78rem;font-weight:400;color:var(--ink-2)}
+.pgrp .pgh{margin:0 0 12px;font-size:1.05rem;color:var(--ink);display:flex;justify-content:space-between;align-items:baseline}
+.pgrp .pgh small{font-size:.78rem;font-weight:400;color:var(--ink-2)}
 .pgrid{display:grid;grid-template-columns:repeat(10,1fr);gap:5px 3px;direction:rtl}
 .pgrid svg{width:100%;aspect-ratio:20/32;fill:var(--ctx);opacity:0;transform:translateY(6px);transition:fill .45s var(--ease),opacity .4s var(--ease),transform .4s var(--ease)}
 .in .pgrid svg{opacity:1;transform:none}
@@ -286,7 +286,7 @@ td.n{font-variant-numeric:tabular-nums;font-weight:600}
   .pgrp{display:none;padding:16px 14px}
   .pgrp.on{display:block}
   .pgrid{gap:6px 4px;max-width:420px;margin:0 auto}
-  .pgrp h4{display:none}
+  .pgrp .pgh{display:none}
 }
 .waffle{display:none}
 .waffle i{aspect-ratio:1;border-radius:4px;background:var(--ctx);transition:background .45s var(--ease)}
@@ -398,7 +398,7 @@ footer ul{padding:0 18px 0 0}
   <p class="caveat">הסקירה מתבססת על סקר שערך הפורום הכלכלי העולמי בין מאי לספטמבר 2026. ענו עליו יותר מ-1,500 מעסיקים גדולים, עם 500 עובדים ומעלה, ב-28 ענפים וב-55 כלכלות, ותיארו מה הם מצפים ומתכננים לעשות עד 2032.</p>
   <div class="hero-viz">
     <div class="glass reveal flowcard">
-      <h3>עד 2032 ייווצרו יותר משרות משייעלמו</h3>
+      <h2 class="h3">עד 2032 ייווצרו יותר משרות משייעלמו</h2>
       <div class="flow">
         <div class="frow"><span class="fl">נוצרות</span><div class="ftrack"><i class="ff" style="--w:100%;background:var(--s1)"></i></div><b class="fv num count" data-to="217" data-suf="M">217M</b></div>
         <div class="frow"><span class="fl">נעלמות</span><div class="ftrack"><i class="ff" style="--w:59%;background:var(--s3)"></i><i class="fnet" style="--l:59%"><span>נטו <span class="num" dir="ltr">+<span class="count" data-to="89">89</span>M</span></span></i></div><b class="fv num count" data-to="128" data-suf="M">128M</b></div>
@@ -712,7 +712,7 @@ peopleEl.innerHTML=sets.map((g,gi)=>{
   for(;idx<100;idx++)icons+=`<svg class="ghost" style="transition-delay:${idx*7}ms"><use href="#pp"/></svg>`;
   const need=g.d[1]+g.d[2]+g.d[3];
   return `<div class="pgrp reveal${gi===0?' on':''}" data-set="${g.k}" role="img" aria-label="${g.name}. מתוך 100 עובדים, ${g.d.map((n,ci)=>n+' '+cats[ci][0]).join(', ')}">
-    <h4>${g.name}<small>מתוך 100 עובדים</small></h4>
+    <h3 class="pgh">${g.name}<small>מתוך 100 עובדים</small></h3>
     <div class="pgrid">${icons}</div>
     <div class="pkey"><span><b>${need}</b>יצטרכו הכשרה</span><span class="warn"><b>${g.d[3]}</b>כנראה לא יקבלו</span></div>
   </div>`;}).join('');
