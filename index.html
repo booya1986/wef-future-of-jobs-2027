@@ -188,12 +188,22 @@ footer ul{padding:0 18px 0 0}
   .dhead span:last-child{padding-right:10px}
   .stack div{font-size:.78rem}
 }
+.brandbar{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding-top:26px;margin-bottom:30px}
+.brand-avi{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:600}
+.brand-sep{width:1px;height:30px;background:rgba(255,255,255,.22)}
+.brand-src{display:flex;align-items:center;gap:10px;color:var(--ink-2);font-size:.85rem}
+.brand-src img{filter:brightness(0) invert(1);opacity:.92;height:42px;width:auto}
 </style>
 </head>
 <body>
 <div id="tip" role="tooltip"></div>
 
 <header class="wrap">
+  <div class="brandbar">
+    <a class="brand-avi" href="https://www.avilevi.co.il" target="_blank" rel="noopener"><img src="assets/avi-logo.png" alt="" width="34" height="34"><span>אבי לוי</span></a>
+    <span class="brand-sep"></span>
+    <span class="brand-src"><span>מבוסס על דוח של</span><img src="assets/wef-logo.svg" alt="World Economic Forum" height="34"></span>
+  </div>
   <div class="kicker">הפורום הכלכלי העולמי · Future of Jobs Report 2027 · דצמבר 2026</div>
   <h1>AI כמעט לא משנה את <em>מספר</em> המשרות. הוא משנה <em>אילו</em> משרות יש.</h1>
   <p class="lede">לכן השאלה היא אם ארגונים יצליחו להעביר אנשים מתפקיד שנעלם לתפקיד שגדל, ומהר מספיק.</p>
@@ -212,34 +222,34 @@ footer ul{padding:0 18px 0 0}
   <div class="sec-k">Key Insights</div>
   <h2>שבע התובנות המרכזיות של הדוח</h2>
   <div class="kis">
-    <div class="glass ki reveal"><div class="ki-n">01</div><div class="ki-stat num">‎+0.4M</div><b>AI יוצר כמעט בדיוק כמה שהוא מוחק</b><span>19 מיליון משרות חדשות מול 18 מיליון שנעלמות. אבל התנועה עצמה כמעט הוכפלה לעומת הדוח הקודם, ולכן השאלה היא לא כמה משרות יהיו אלא מי יעבור לאן.</span></div>
-    <div class="glass ki reveal"><div class="ki-n">02</div><div class="ki-stat num">59%</div><b>הפתרון של המעסיקים הוא לשנות מבפנים</b><span>59% מתכננים לשנות את המשימות שעובדים עושים, ו-50% להעביר עובדים מתפקיד שמצטמצם לתפקיד שגדל. רק 17% מתכננים לפטר.</span></div>
-    <div class="glass ki reveal"><div class="ki-n">03</div><div class="ki-stat num">7 מ-10</div><b>אוריינות AI במקום הראשון, אבל רוב הרשימה אנושית</b><span>אוריינות AI מובילה עם 53%. אבל שבע מעשר המיומנויות המובילות הן לא טכנולוגיות. גמישות, חשיבה אנליטית, יצירתיות, מנהיגות וסקרנות.</span></div>
-    <div class="glass ki reveal"><div class="ki-n">04</div><div class="ki-stat num">14 מ-100</div><b>הפער בהכשרה מתרחב</b><span>64 מכל 100 עובדים יצטרכו הכשרה עד 2032 (בדוח הקודם 59), ו-14 כנראה לא יקבלו אותה (בדוח הקודם 11).</span></div>
-    <div class="glass ki reveal"><div class="ki-n">05</div><div class="ki-stat num">44%</div><b>לתפקיד שנעלם יש שכנים בצרה</b><span>44% מהתפקידים הכי קרובים לתפקיד שנעלם, נעלמים גם הם. כשש מכל עשר דרכי מעבר דורשות לעבור לתחום אחר.</span></div>
-    <div class="glass ki reveal"><div class="ki-n">06</div><div class="ki-stat num">23%</div><b>התואר האקדמי מאבד מעמד</b><span>רק 23% מהמעסיקים רואים בו דרך עיקרית לבדוק מיומנויות בגיוס. ב-2023 זה היה 45%. ניסיון עבודה ומבחנים פנימיים תפסו את מקומו.</span></div>
-    <div class="glass ki reveal" style="grid-column:1/-1"><div class="ki-n">07</div><div class="ki-stat num">53% <small style="font-size:1rem;color:var(--ink-2);font-weight:400">מול</small> 29%</div><b>שחיקת מיומנויות היא הסיכון שהכי פחות מטפלים בו</b><span>53% מהמעסיקים רואים את הסכנה שעובדים יאבדו יכולות כי AI עושה את החשיבה בשבילם. רק 29% עושים משהו נגדה.</span></div>
+    <div class="glass ki reveal"><div class="ki-n">01</div><div class="ki-stat num">‎+0.4M</div><b>משרות נטו, זה כל מה ש-AI מוסיף</b><span>19 מיליון משרות נוצרות ו-18 מיליון נעלמות. התנועה בין תפקידים כמעט הוכפלה מאז הדוח הקודם, ולכן השאלה היא מי יעבור לאן.</span></div>
+    <div class="glass ki reveal"><div class="ki-n">02</div><div class="ki-stat num">59%</div><b>מהמעסיקים ישנו את המשימות של העובדים, ורק 17% יפטרו</b><span>50% יעבירו עובדים מתפקיד שמצטמצם לתפקיד שגדל.</span></div>
+    <div class="glass ki reveal"><div class="ki-n">03</div><div class="ki-stat num">7 מ-10</div><b>המיומנויות המובילות הן מיומנויות אנושיות</b><span>גמישות, חשיבה אנליטית, יצירתיות, מנהיגות וסקרנות. בראש הרשימה עדיין אוריינות AI, עם 53% מהמעסיקים.</span></div>
+    <div class="glass ki reveal"><div class="ki-n">04</div><div class="ki-stat num">14 מ-100</div><b>עובדים כנראה לא יקבלו את ההכשרה שהם צריכים</b><span>בדוח הקודם 11. בסך הכול 64 מכל 100 עובדים יצטרכו הכשרה עד 2032, לעומת 59 בדוח הקודם.</span></div>
+    <div class="glass ki reveal"><div class="ki-n">05</div><div class="ki-stat num">44%</div><b>מהתפקידים הכי קרובים לתפקיד שנעלם, נעלמים גם הם</b><span>ליד תפקיד שגדל זה רק 11%. כשש מכל עשר דרכים לתפקיד שגדל מחייבות לעבור לתחום אחר.</span></div>
+    <div class="glass ki reveal"><div class="ki-n">06</div><div class="ki-stat num">23%</div><b>מהמעסיקים בלבד בודקים מיומנויות בגיוס בעיקר לפי תואר אקדמי</b><span>ב-2023 זה היה 45%. ניסיון עבודה (64%) ומבחנים פנימיים (52%) תפסו את מקומו.</span></div>
+    <div class="glass ki reveal" style="grid-column:1/-1"><div class="ki-n">07</div><div class="ki-stat num">53%</div><b>מהמעסיקים חוששים משחיקת מיומנויות, ורק 29% מטפלים בה</b><span>הסכנה היא שעובדים יאבדו יכולות כי AI חושב בשבילם. זה הפער הגדול ביותר בין סיכון שרואים לסיכון שמטפלים בו.</span></div>
   </div>
 </section>
 
 <section>
   <div class="sec-k">משרות</div>
-  <h2>באחוזים, טכנולוגיה. במספרים, עבודה פיזית וטיפול באנשים.</h2>
+  <h2>תפקידי הטכנולוגיה יגדלו הכי מהר, אבל הכי הרבה משרות חדשות יהיו בעבודה פיזית ובטיפול באנשים</h2>
   <p class="answer">מומחי AI גדלים מהר, אבל מבסיס קטן. עובדי חקלאות גדלים לאט, אבל יש מהם מאות מיליונים. ומה שהכי מתכווץ זה עבודה משרדית, וגם, לראשונה, חלק מעבודת התוכנה.</p>
   <div class="glass reveal">
-    <h3>הכי מהר באחוזים, צמיחה נטו 2027 עד 2032</h3>
+    <h3>התפקידים שיגדלו ויתכווצו הכי מהר עד 2032, באחוז מהעובדים בתפקיד היום</h3>
     <div class="dhead"><span>גדלים</span><span>מתכווצים</span></div>
     <div class="div" id="jobs"></div>
     <div class="src">מקור, איור 2.1 בדוח. אחוז מכוח העבודה הנוכחי בכל תפקיד.</div>
   </div>
   <div class="grid2" style="margin-top:18px">
     <div class="glass reveal">
-      <h3>הכי הרבה משרות חדשות, במיליונים</h3>
+      <h3>התפקידים שיוסיפו הכי הרבה משרות עד 2032, במיליונים</h3>
       <div class="bars" id="absGrow"></div>
       <p class="src">15 התפקידים שהכי גדלים במספרים יוסיפו יחד 81 מיליון משרות.</p>
     </div>
     <div class="glass reveal">
-      <h3>הכי הרבה משרות שנעלמות, במיליונים</h3>
+      <h3>התפקידים שיאבדו הכי הרבה משרות עד 2032, במיליונים</h3>
       <div class="bars" id="absDecl"></div>
       <p class="src">15 התפקידים שהכי מתכווצים יאבדו יחד 31 מיליון משרות.</p>
     </div>
@@ -247,12 +257,12 @@ footer ul{padding:0 18px 0 0}
 </section>
 
 <section>
-  <div class="sec-k">מי מזיז את המספרים</div>
-  <h2>הטכנולוגיה מזיזה הכי הרבה אנשים, לשני הכיוונים</h2>
+  <div class="sec-k">המגמות שמזיזות משרות</div>
+  <h2>הטכנולוגיה יוצרת ומוחקת יותר משרות מכל מגמה אחרת</h2>
   <p class="answer">127 מיליון משרות זזות, ובסוף נשארות רק 23 מיליון נטו. לכן הדוח מזהיר שהטכנולוגיה דורשת יותר תשומת לב ממה שהמספר הסופי מרמז.</p>
   <div class="glass reveal">
     <table>
-      <thead><tr><th>משפחת המגמות</th><th>נוצרות</th><th>נעלמות</th><th>נטו</th><th style="width:34%">יחס</th></tr></thead>
+      <thead><tr><th>מגמה</th><th>נוצרות</th><th>נעלמות</th><th>נטו</th><th style="width:34%">נוצרות מול נעלמות</th></tr></thead>
       <tbody id="churn"></tbody>
     </table>
     <div class="src">במיליוני משרות. מקור, איור 2.5 בדוח. כחול משרות שנוצרות, כתום משרות שנעלמות.</div>
@@ -261,16 +271,16 @@ footer ul{padding:0 18px 0 0}
 
 <section>
   <div class="sec-k">מיומנויות</div>
-  <h2>מה שהכי צריך הוא גם מה שהכי קשה למצוא</h2>
+  <h2>המיומנויות שהכי צריך הן גם הכי קשות לגיוס</h2>
   <p class="answer">שתי מיומנויות ה-AI בראש בשתי הרשימות. ומיד אחריהן, אותן מיומנויות אנושיות. מי שמחכה לגייס אותן מבחוץ, ייתקע.</p>
   <div class="grid2">
     <div class="glass reveal">
-      <h3>מיומנויות ליבה היום, אחוז המעסיקים</h3>
+      <h3>המיומנויות הכי חשובות בעבודה היום, אחוז המעסיקים שבחרו בהן</h3>
       <div class="bars" id="core"></div>
       <div class="src">כחול טכנולוגיה, ירוק מיומנויות אנושיות ועסקיות. מקור, איור 3.3.</div>
     </div>
     <div class="glass reveal">
-      <h3>הכי קשה לגייס, אחוז המעסיקים</h3>
+      <h3>המיומנויות שהכי קשה למצוא אצל מועמדים, אחוז המעסיקים</h3>
       <div class="bars" id="hard"></div>
       <div class="src">מקור, איור 3.10.</div>
       <div style="margin-top:26px">
@@ -278,21 +288,21 @@ footer ul{padding:0 18px 0 0}
         <div class="k">מהמעסיקים מצפים שהשימוש באוריינות AI יעלה עד 2032. רק 5% מצפים לירידה.</div>
       </div>
       <div style="margin-top:18px">
-        <div class="stat num">17% ← 13%</div>
-        <div class="k">ירידה בשיעור המעסיקים שרואים בתכנות מיומנות ליבה, בין הדוח הקודם לזה.</div>
+        <div class="stat num">13%</div>
+        <div class="k">מהמעסיקים רואים היום בתכנות מיומנות ליבה. בדוח הקודם 17%.</div>
       </div>
     </div>
   </div>
   <div class="grid3" style="margin-top:18px">
-    <div class="glass reveal"><div class="stat num">7 <small>שעות</small></div><div class="k">להגיע לרמת מתחיל באוריינות AI, לפי Coursera. רמה מתקדמת בערך 20 שעות.</div></div>
-    <div class="glass reveal"><div class="stat num">136 <small>שעות</small></div><div class="k">רק לרמת מתחיל ביישום AI, אוטומציה ונתונים. ההבנה מהירה, היישום ארוך.</div></div>
-    <div class="glass reveal"><div class="stat num">39% ← 40%</div><div class="k">השינוי במיומנויות התייצב, אבל הוא עדיין גבוה. ומי שמתכנן להכשיר יותר עובדים, מצפה לפחות טלטלה.</div></div>
+    <div class="glass reveal"><div class="stat num">7 <small>שעות</small></div><div class="k">מספיקות כדי להגיע לרמת מתחיל באוריינות AI (Coursera). לרמה מתקדמת צריך בערך 20.</div></div>
+    <div class="glass reveal"><div class="stat num">136 <small>שעות</small></div><div class="k">נדרשות רק כדי להגיע לרמת מתחיל ביישום AI, אוטומציה ונתונים. ליישם AI לוקח פי כמעט עשרים מאשר להבין אותו.</div></div>
+    <div class="glass reveal"><div class="stat num">40%</div><div class="k">מהמיומנויות המרכזיות ישתנו עד 2032, כמעט כמו 39% בדוח הקודם. מי שמתכנן להכשיר יותר עובדים מצפה לפחות טלטלה.</div></div>
   </div>
 </section>
 
 <section>
   <div class="sec-k">הכשרה</div>
-  <h2>אם העולם היה 100 עובדים</h2>
+  <h2>אם העולם היה 100 עובדים, 64 מהם יצטרכו הכשרה עד 2032</h2>
   <p class="answer">יותר עובדים מאי פעם עוברים הכשרה, 59% לעומת 41% ב-2023. אבל הצורך גדל מהר יותר.</p>
   <div class="glass reveal">
     <div class="tabs" role="group" aria-label="בחירת קבוצה">
@@ -308,44 +318,44 @@ footer ul{padding:0 18px 0 0}
   </div>
   <div class="grid3" style="margin-top:18px">
     <div class="glass reveal"><div class="stat num">54%</div><div class="k">מהמעסיקים מצפים שההכשרה תחזיר את עצמה רק אחרי חצי שנה או יותר. רק 14% מצפים לזה תוך שלושה חודשים.</div></div>
-    <div class="glass reveal"><div class="stat num">4% <small>מול</small> 10%</div><div class="k">מודעות דרושים בארה״ב שמציעות הכשרה, בתפקידים הכי חשופים ל-AI מול הכי פחות חשופים (Indeed).</div></div>
+    <div class="glass reveal"><div class="stat num">4% <small>מול</small> 10%</div><div class="k">ממודעות הדרושים בארה״ב מציעות הכשרה, בתפקידים הכי חשופים ל-AI מול הכי פחות חשופים. דווקא מי שהכי צריך הכשרה מקבל פחות (Indeed).</div></div>
     <div class="glass reveal"><div class="stat" style="font-size:1.5rem">שחיקה פוגעת, שייכות עוזרת</div><div class="k">זמן קבוע שמוקצה ללמידה ועמיתים שעוזרים מנבאים הצלחה בפיתוח מיומנות יותר מאשר מנהל שתומך (BetterUp).</div></div>
   </div>
 </section>
 
 <section>
   <div class="sec-k">מעברים בין תפקידים, פרק חדש בדוח</div>
-  <h2>הבניין הצמוד גם הוא בסכנה</h2>
+  <h2>גם התפקיד הכי דומה לתפקיד שנעלם נמצא בדרך כלל בסכנה</h2>
   <p class="answer">מי שעובד בתפקיד שנעלם יחפש קודם תפקיד דומה. אבל לרוב גם התפקיד הדומה נעלם. קופאים הכי קרובים לפקידי בנק, ועוזרים אדמיניסטרטיביים לעוזרים בכירים. ארבעתם ברשימת המתכווצים הכי מהר.</p>
   <div class="grid4">
-    <div class="glass reveal"><div class="stat num">44% <small>מול</small> 11%</div><div class="k">מהתפקידים הכי קרובים שגם הם מתכווצים, לתפקיד שנעלם מול תפקיד שגדל.</div></div>
-    <div class="glass reveal"><div class="stat num">6 <small>מ-10</small></div><div class="k">דרכים מתפקיד שנעלם לתפקיד שגדל עוברות למשפחת תפקידים אחרת.</div></div>
-    <div class="glass reveal"><div class="stat num">13 <small>מול</small> 8</div><div class="k">מיומנויות חשובות בתפקיד שגדל לעומת תפקיד שנעלם, בחציון.</div></div>
-    <div class="glass reveal"><div class="stat num">76% <small>מול</small> 25%</div><div class="k">חשיבה אנליטית ומערכתית חשובה בתפקידים שגדלים מול אלה שנעלמים. הפער הגדול מכל המיומנויות.</div></div>
+    <div class="glass reveal"><div class="stat num">44% <small>מול</small> 11%</div><div class="k">מהתפקידים הכי קרובים מתכווצים גם הם, ליד תפקיד שנעלם מול ליד תפקיד שגדל.</div></div>
+    <div class="glass reveal"><div class="stat num">6 <small>מ-10</small></div><div class="k">הדרכים מתפקיד שנעלם לתפקיד שגדל מחייבות לעבור למשפחת תפקידים אחרת.</div></div>
+    <div class="glass reveal"><div class="stat num">13 <small>מול</small> 8</div><div class="k">מיומנויות חשובות בחציון בתפקיד שגדל, לעומת תפקיד שנעלם. התפקידים שגדלים דורשים יותר מכל עובד.</div></div>
+    <div class="glass reveal"><div class="stat num">76% <small>מול</small> 25%</div><div class="k">מהתפקידים שגדלים צריכים חשיבה אנליטית ומערכתית, מול התפקידים שנעלמים. זה הפער הגדול מכל המיומנויות.</div></div>
   </div>
   <div class="glass reveal" style="margin-top:18px">
-    <h3>והחדשות הטובות</h3>
+    <h3>החדשות הטובות, הפער בין התפקידים יכול להצטמצם</h3>
     <p class="muted" style="margin:0">כשמכניסים לחישוב איך המיומנויות ישתנו עד 2032, 38% מהדרכים מתפקיד שנעלם לתפקיד שגדל מתקרבות, ורק 30% מתרחקות. מה שמקרב אותן זה כמעט רק מיומנויות אנושיות, חשיבה אנליטית, סקרנות וחשיבה יצירתית. אבל 96% מהדרכים עדיין ידרשו לפחות מיומנות חדשה אחת. ובשוק עצמו, לפי LinkedIn, רק 26% מהגיוסים ב-2025 הגיעו מענף אחר, לעומת 30.4% ב-2022, למרות ש-74% מהמועמדויות הן לענף אחר.</p>
   </div>
 </section>
 
 <section>
   <div class="sec-k">אסטרטגיה</div>
-  <h2>לא לגייס ולא לפטר. לשנות מבפנים.</h2>
+  <h2>רוב המעסיקים לא יגייסו ולא יפטרו, אלא ישנו את העבודה מבפנים</h2>
   <p class="answer">יותר מ-95% מהמעסיקים בכל ענף רואים בהון האנושי חסם לשינוי. והתשובה שלהם היא קודם כול העברה של מי שכבר יש.</p>
   <div class="grid2">
     <div class="glass reveal">
-      <h3>מה המעסיקים מתכננים, אחוז המעסיקים</h3>
+      <h3>מה המעסיקים מתכננים לעשות עם כוח האדם עד 2032, אחוז המעסיקים</h3>
       <div class="bars" id="strat"></div>
       <div class="src">כחול העברה פנימית, ירוק גיוס והרחבה, כתום צמצום. מקור, איור 5.3.</div>
     </div>
     <div class="glass reveal">
-      <h3>איך יבדקו מיומנויות בגיוס, אחוז המעסיקים</h3>
+      <h3>איך המעסיקים יבדקו מיומנויות של מועמדים, אחוז המעסיקים</h3>
       <div class="bars" id="assess"></div>
       <div class="src">מקור, איור 5.8. תואר אקדמי ירד מ-45% ב-2023 ו-43% ב-2025.</div>
       <div style="margin-top:22px">
         <div class="stat num">12%</div>
-        <div class="k">בלבד חושבים שהדרכים הרגילות לגייס עובדים יספיקו. 49% רואים בצעירים ובוגרים טריים מאגר שנהיה חשוב יותר.</div>
+        <div class="k">מהמעסיקים בלבד חושבים שהדרכים הרגילות לגייס עובדים יספיקו. 49% רואים בצעירים ובוגרים טריים מאגר שנהיה חשוב יותר.</div>
       </div>
     </div>
   </div>
@@ -356,35 +366,35 @@ footer ul{padding:0 18px 0 0}
   <h2>79% מהתפקידים יעבדו עם AI עד 2032</h2>
   <p class="answer">בתפקידים שגדלים AI יעבוד בעיקר לצד האדם. בתפקידים שנעלמים, בעיקר במקומו.</p>
   <div class="glass reveal">
-    <h3>כמה עמוק AI ייכנס, אחוז התפקידים</h3>
+    <h3>באיזו מידה AI ייכנס לתפקידים עד 2032, אחוז התפקידים</h3>
     <div class="stack" id="deploy" role="img" aria-label="15% עזרה במשימות, 25% תהליך חצי אוטומטי, 22% אוטומציה עם בדיקה קבועה, 16% אוטומציה עם התערבות בתקלות בלבד, 21% בלי הטמעה או בלי חזון"></div>
     <div class="keyrow" id="deployKey"></div>
     <div class="src">מקור, איור 5.11. בתפקידים שגדלים 44% עזרה מול 35% אוטומציה. בתפקידים שנעלמים 48% אוטומציה מול 27% עזרה.</div>
   </div>
   <div class="grid2" style="margin-top:18px">
     <div class="glass reveal">
-      <h3>מה יהפוך את AI לתוצאות, אחוז המעסיקים</h3>
+      <h3>מה המעסיקים יעשו כדי ש-AI יביא תוצאות, אחוז המעסיקים</h3>
       <div class="bars" id="aistrat"></div>
       <div class="src">מקור, איור 5.13.</div>
     </div>
     <div class="glass reveal">
-      <h3>הסיכונים, רואים מול מטפלים</h3>
+      <h3>סיכוני AI, כמה מעסיקים רואים כל סיכון מול כמה מטפלים בו</h3>
       <div id="risks"></div>
       <div class="src">אפור רואים ולא מטפלים, כחול מטפלים באופן פעיל. מקור, איור 5.14.</div>
     </div>
   </div>
-  <h3 style="margin-top:30px">המשימות החדשות, במילים של המעסיקים</h3>
+  <h3 style="margin-top:30px">המשימות החדשות ש-AI ייצור, לפי תשובות המעסיקים</h3>
   <div class="grid4">
-    <div class="glass reveal"><div class="stat num">44%</div><div class="k"><b style="color:var(--ink)">להשתמש</b> במה ש-AI מוציא. לפרש, להחליט, להתאים שירות אישית.</div></div>
-    <div class="glass reveal"><div class="stat num">30%</div><div class="k"><b style="color:var(--ink)">להפעיל</b> AI. לנהל ולפקח על סוכנים ועל צוותים של אנשים ו-AI.</div></div>
-    <div class="glass reveal"><div class="stat num">28%</div><div class="k"><b style="color:var(--ink)">לעצב</b> AI. לבנות ולאמן כלים, ולתכנן מחדש את העבודה סביבם.</div></div>
-    <div class="glass reveal"><div class="stat num">28%</div><div class="k"><b style="color:var(--ink)">לוודא</b>. לבדוק ולתקן תוצרים. "לדעת מתי המכונה טועה, ושתהיה לך הסמכות להתערב".</div></div>
+    <div class="glass reveal"><div class="stat num">44%</div><div class="k">מתשובות המעסיקים על משימות חדשות הן <b style="color:var(--ink)">להשתמש</b> במה ש-AI מוציא. לפרש, להחליט, להתאים שירות אישית.</div></div>
+    <div class="glass reveal"><div class="stat num">30%</div><div class="k">מהתשובות הן <b style="color:var(--ink)">להפעיל</b> AI. לנהל ולפקח על סוכנים ועל צוותים של אנשים ו-AI.</div></div>
+    <div class="glass reveal"><div class="stat num">28%</div><div class="k">מהתשובות הן <b style="color:var(--ink)">לעצב</b> AI. לבנות ולאמן כלים, ולתכנן מחדש את העבודה סביבם.</div></div>
+    <div class="glass reveal"><div class="stat num">28%</div><div class="k">מהתשובות הן <b style="color:var(--ink)">לוודא</b>. לבדוק ולתקן תוצרים. "לדעת מתי המכונה טועה, ושתהיה לך הסמכות להתערב".</div></div>
   </div>
 </section>
 
 <section>
   <div class="sec-k">פרופילים</div>
-  <h2>ישראל ובנקאות</h2>
+  <h2>מה הדוח אומר על ישראל ועל ענף הבנקאות</h2>
   <p class="answer">פרופיל של מדינה או ענף מתפרסם כשיש לפחות 20 משיבים, ולכן כדאי לקרוא את המספרים ככיוון, לא כמדידה מדויקת.</p>
   <div class="grid2">
     <div class="glass prof reveal">
@@ -503,5 +513,6 @@ document.addEventListener('pointermove',e=>{
   tip.style.left=x+'px';tip.style.top=(e.clientY+16)+'px';
 });
 </script>
+<script src="assets/qa.js" defer></script>
 </body>
 </html>
